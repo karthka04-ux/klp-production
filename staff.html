@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>KLP Global Enterprises - Staff Production Entry</title>
+  <style>
+    :root {
+      --navy: #0f172a;
+      --blue: #1e3a8a;
+      --blue2: #2563eb;
+      --teal: #0f766e;
+      --red: #dc2626;
+      --amber: #d97706;
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --line: #cbd5e1;
+      --muted: #475569;
+    }
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background: var(--bg);
+      color: var(--navy);
+      margin: 0;
+      padding: 14px 12px 32px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .navy-banner {
+      background: linear-gradient(135deg, var(--navy), var(--blue));
+      color: #ffffff;
+      padding: 16px 14px;
+      border-radius: 14px;
+      text-align: center;
+      margin-bottom: 12px;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.22);
+    }
+    .navy-banner h1 {
+      margin: 0;
+      font-size: 20px;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+    }
+    .banner-sub {
+      margin: 5px 0 0;
+      font-size: 13px;
+      font-weight: bold;
+      color: #e2e8f0;
+    }
+    .banner-loc {
+      margin: 4px 0 0;
+      font-size: 11.5px;
+      color: #cbd5e1;
+    }
+    .pill-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .clock-pill {
+      background: rgba(15, 23, 42, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #ffffff;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: bold;
+    }
+    .live-pill {
+      background: rgba(16, 185, 129, 0.18);
+      border: 1px solid #34d399;
+      color: #a7f3d0;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 11.5px;
+      font-weight: bold;
+    }
+    .live-pill.err {
+      background: rgba(239, 68, 68, 0.22);
+      border-color: #f87171;
+      color: #fecaca;
+    }
+    .top-nav {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .nav-tab {
+      background: #ffffff;
+      color: var(--blue);
+      border: 1.5px solid var(--line);
+      border-radius: 10px;
+      padding: 11px 8px;
+      font-size: 14px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .nav-tab.active {
+      background: var(--blue);
+      color: #ffffff;
+      border-color: var(--blue);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 14px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+    }
+    .sec-title {
+      font-size: 15px;
+      font-weight: bold;
+      color: var(--blue);
+      margin: 0 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .form-group {
+      margin-bottom: 12px;
+    }
+    label {
+      display: block;
+      font-size: 12px;
+      font-weight: bold;
+      color: #334155;
+      margin-bottom: 4px;
+    }
+    input, select, button {
+      font-family: inherit;
+      font-size: 14px;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+    }
+    input, select {
+      width: 100%;
+      padding: 10px;
+      background: #ffffff;
+      color: var(--navy);
+      min-height: 44px;
+    }
+    input:focus, select:focus {
+      outline: none;
+      border-color: var(--blue2);
+      box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.14);
+    }
+    .staff-row {
+      display: flex;
+      gap: 8px;
+      align-items: stretch;
+    }
+    .staff-row select {
+      flex: 1;
+      min-width: 0;
+    }
+    .btn-mini {
+      background: #eef2ff;
+      color: var(--blue);
+      border: 1px solid #c7d2fe;
+      font-weight: bold;
+      padding: 0 12px;
+      cursor: pointer;
+      white-space: nowrap;
+      min-height: 44px;
+    }
+    .add-staff-box {
+      display: flex;
+      gap: 8px;
+      margin-top: 8px;
+      padding: 8px;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+    }
+    .add-staff-box input {
+      min-height: 38px;
+      padding: 7px 9px;
+      font-size: 13px;
+    }
+    .btn-save-staff {
+      background: var(--blue2);
+      color: #ffffff;
+      border: none;
+      font-weight: bold;
+      padding: 0 14px;
+      cursor: pointer;
+      white-space: nowrap;
+      min-height: 38px;
+    }
+    .model-card {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 10px;
+      margin-bottom: 10px;
+    }
+    .model-top {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    .model-top input {
+      flex: 1;
+      min-width: 0;
+    }
+    .btn-rm {
+      background: #fee2e2;
+      color: var(--red);
+      border: 1px solid #fca5a5;
+      font-weight: bold;
+      min-width: 42px;
+      min-height: 44px;
+      cursor: pointer;
+    }
+    .nums-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .btn-add-row {
+      width: 100%;
+      padding: 11px;
+      background: #eff6ff;
+      color: var(--blue);
+      border: 1.5px dashed var(--blue2);
+      font-weight: bold;
+      cursor: pointer;
+      min-height: 44px;
+    }
+    .totals-box {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin: 12px 0;
+    }
+    .tot-item {
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 10px 6px;
+      text-align: center;
+    }
+    .tot-item span {
+      display: block;
+      font-size: 11.5px;
+      color: var(--muted);
+      font-weight: bold;
+    }
+    .tot-item b {
+      display: block;
+      font-size: 19px;
+      margin-top: 2px;
+      color: var(--blue);
+    }
+    .tot-item.rej b { color: var(--red); }
+    .tot-item.net b { color: var(--teal); }
+    .btn-submit {
+      width: 100%;
+      padding: 13px;
+      background: var(--blue);
+      color: #ffffff;
+      border: none;
+      font-size: 15px;
+      font-weight: bold;
+      cursor: pointer;
+      min-height: 48px;
+      box-shadow: 0 3px 8px rgba(30, 58, 138, 0.22);
+    }
+    .btn-submit:disabled {
+      opacity: 0.65;
+      cursor: not-allowed;
+    }
+    .msg-box {
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: bold;
+      display: none;
+    }
+    .msg-box.show { display: block; }
+    .msg-ok {
+      background: #dcfce7;
+      color: #14532d;
+      border: 1px solid #4ade80;
+    }
+    .msg-err {
+      background: #fee2e2;
+      color: #7f1d1d;
+      border: 1px solid #f87171;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      min-width: 520px;
+    }
+    th {
+      background: var(--blue);
+      color: #ffffff;
+      text-align: left;
+      padding: 9px 8px;
+      white-space: nowrap;
+    }
+    td {
+      padding: 8px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    tr:nth-child(even) td { background: #f8fafc; }
+    .num-r { text-align: right; }
+    .note {
+      font-size: 12px;
+      color: var(--muted);
+      margin: 8px 0 0;
+      line-height: 1.45;
+    }
+    .hidden { display: none !important; }
+    @media (max-width: 520px) {
+      .grid-2 { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="navy-banner">
+      <h1>KLP GLOBAL ENTERPRISES</h1>
+      <div class="banner-sub">Staff Production Entry Dashboard</div>
+      <div class="banner-loc">Sunguvarchatram, Kanchipuram District, Tamil Nadu</div>
+      <div class="pill-row">
+        <span id="liveClock" class="clock-pill">📅 --/--/---- | 🕒 --:--:--</span>
+        <span id="connBadge" class="live-pill">Connecting Firestore...</span>
+      </div>
+    </div>
+
+    <div class="top-nav">
+      <button type="button" class="nav-tab active" data-tab="entry">✏️ New Entry</button>
+      <button type="button" class="nav-tab" data-tab="recent">📋 Recent Entries</button>
+    </div>
+
+    <!-- TAB 1: ENTRY -->
+    <div id="tabEntry">
+      <form id="entryForm" class="card">
+        <div class="sec-title">Production &amp; Rejection Entry</div>
+
+        <div class="grid-2">
+          <div class="form-group">
+            <label for="entryDate">Entry Date</label>
+            <input type="date" id="entryDate" required />
+          </div>
+          <div class="form-group">
+            <label for="enteredBy">Entered By (Your Name)</label>
+            <input type="text" id="enteredBy" placeholder="e.g. Karthick / Supervisor" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="workerSelect">Staff / Worker Name</label>
+          <div class="staff-row">
+            <select id="workerSelect" required>
+              <option value="">-- Select Staff --</option>
+            </select>
+            <button type="button" id="toggleStaffBtn" class="btn-mini">+ New Staff</button>
+          </div>
+          <div id="addStaffBox" class="add-staff-box hidden">
+            <input type="text" id="newStaffName" placeholder="Enter new staff name" />
+            <button type="button" id="saveStaffBtn" class="btn-save-staff">Add</button>
+          </div>
+        </div>
+
+        <div class="sec-title" style="margin-top:14px;">Models Produced</div>
+        <div id="modelRowsContainer"></div>
+        <datalist id="modelSuggestions"></datalist>
+
+        <button type="button" id="addModelBtn" class="btn-add-row">+ Add Another Model</button>
+
+        <div class="totals-box">
+          <div class="tot-item"><span>Production</span><b id="sumQty">0</b></div>
+          <div class="tot-item rej"><span>Rejection</span><b id="sumRej">0</b></div>
+          <div class="tot-item net"><span>Net Qty</span><b id="sumNet">0</b></div>
+        </div>
+
+        <button type="submit" id="submitBtn" class="btn-submit">💾 Save &amp; Send Live</button>
+        <div id="formMsg" class="msg-box"></div>
+        <p class="note">Saved directly to Firestore cloud (`production` collection) and appears live on the Owner Dashboard.</p>
+      </form>
+    </div>
+
+    <!-- TAB 2: RECENT ENTRIES -->
+    <div id="tabRecent" class="hidden">
+      <div class="card">
+        <div class="sec-title">Recent Live Entries</div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Staff</th>
+                <th>Models (Qty / Rej)</th>
+                <th class="num-r">Qty</th>
+                <th class="num-r">Reject</th>
+              </tr>
+            </thead>
+            <tbody id="recentBody">
+              <tr><td colspan="5">Loading...</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">Showing latest entries from Firestore. Corrections or deletions can be done in the Owner Dashboard.</p>
+      </div>
+    </div>
+  </div>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-app.js";
+    import {
+      getFirestore,
+      collection,
+      addDoc,
+      onSnapshot,
+      query,
+      orderBy,
+      limit,
+      serverTimestamp
+    } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyAAMahhsBuhiR0iEGgylDY2ANisCKwFeSc",
+      authDomain: "klp-production-c7db2.firebaseapp.com",
+      projectId: "klp-production-c7db2",
+      storageBucket: "klp-production-c7db2.firebasestorage.app",
+      messagingSenderId: "940979035264",
+      appId: "1:940979035264:web:25eaded4188cc9e0b35a65",
+      measurementId: "G-577J79FX1V"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+    const prodCol = collection(db, "production");
+    const empCol = collection(db, "employees");
+
+    const defaultEmployees = ["Geetha", "Bhavani", "Latha", "Surekha", "Lalitha"];
+    const ENTERED_BY_KEY = "klp_staff_entered_by";
+
+    let firestoreEmployees = [];
+    let recentRecords = [];
+
+    const liveClock = document.getElementById("liveClock");
+    const connBadge = document.getElementById("connBadge");
+    const entryDateInput = document.getElementById("entryDate");
+    const enteredByInput = document.getElementById("enteredBy");
+    const workerSelect = document.getElementById("workerSelect");
+    const toggleStaffBtn = document.getElementById("toggleStaffBtn");
+    const addStaffBox = document.getElementById("addStaffBox");
+    const newStaffNameInput = document.getElementById("newStaffName");
+    const saveStaffBtn = document.getElementById("saveStaffBtn");
+    const modelRowsContainer = document.getElementById("modelRowsContainer");
+    const modelSuggestions = document.getElementById("modelSuggestions");
+    const addModelBtn = document.getElementById("addModelBtn");
+    const submitBtn = document.getElementById("submitBtn");
+    const formMsg = document.getElementById("formMsg");
+    const recentBody = document.getElementById("recentBody");
+
+    function todayYmd() {
+      const n = new Date();
+      return `${n.getFullYear()}-${String(n.getMonth() + 1).padStart(2, "0")}-${String(n.getDate()).padStart(2, "0")}`;
+    }
+
+    function fmtDate(dStr) {
+      if (!dStr) return "-";
+      const p = String(dStr).split("-");
+      return p.length === 3 ? `${p[2]}/${p[1]}/${p[0]}` : dStr;
+    }
+
+    function esc(s) {
+      return String(s ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function showMessage(text, isError = false) {
+      formMsg.textContent = text;
+      formMsg.className = "msg-box show " + (isError ? "msg-err" : "msg-ok");
+    }
+
+    function updateClock() {
+      const now = new Date();
+      const dateStr = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
+      let h = now.getHours();
+      const m = String(now.getMinutes()).padStart(2, "0");
+      const s = String(now.getSeconds()).padStart(2, "0");
+      const ampm = h >= 12 ? "pm" : "am";
+      h = h % 12 || 12;
+      liveClock.textContent = `📅 ${dateStr} | 🕒 ${String(h).padStart(2, "0")}:${m}:${s} ${ampm}`;
+    }
+    updateClock();
+    setInterval(updateClock, 1000);
+
+    function renderStaffOptions(selectName = "") {
+      const current = selectName || workerSelect.value;
+      const merged = Array.from(
+        new Set([...defaultEmployees, ...firestoreEmployees, ...recentRecords.map((r) => r.worker).filter(Boolean)])
+      );
+      workerSelect.innerHTML = `<option value="">-- Select Staff --</option>`;
+      merged.forEach((name) => {
+        const opt = document.createElement("option");
+        opt.value = name;
+        opt.textContent = name;
+        if (name === current) opt.selected = true;
+        workerSelect.appendChild(opt);
+      });
+    }
+
+    function renderModelSuggestions() {
+      const models = Array.from(
+        new Set(
+          recentRecords.flatMap((r) => (r.items || []).map((i) => String(i.model || "").trim()).filter(Boolean))
+        )
+      );
+      modelSuggestions.innerHTML = models.map((m) => `<option value="${esc(m)}"></option>`).join("");
+    }
+
+    function createModelRow(model = "", qty = "", reject = "") {
+      const div = document.createElement("div");
+      div.className = "model-card";
+      div.innerHTML = `
+        <div class="model-top">
+          <input type="text" class="m-name" list="modelSuggestions" placeholder="Model name / code" value="${esc(model)}" />
+          <button type="button" class="btn-rm" title="Remove row">✕</button>
+        </div>
+        <div class="nums-grid">
+          <div>
+            <label>Production Qty</label>
+            <input type="number" class="m-qty" min="0" step="any" placeholder="0" value="${esc(qty)}" />
+          </div>
+          <div>
+            <label>Rejection Qty</label>
+            <input type="number" class="m-rej" min="0" step="any" placeholder="0" value="${esc(reject)}" />
+          </div>
+        </div>
+      `;
+      div.querySelector(".m-qty").addEventListener("input", recalcTotals);
+      div.querySelector(".m-rej").addEventListener("input", recalcTotals);
+      div.querySelector(".btn-rm").addEventListener("click", () => {
+        if (modelRowsContainer.children.length > 1) {
+          div.remove();
+          recalcTotals();
+        }
+      });
+      modelRowsContainer.appendChild(div);
+      recalcTotals();
+    }
+
+    function recalcTotals() {
+      let qSum = 0;
+      let rSum = 0;
+      modelRowsContainer.querySelectorAll(".model-card").forEach((card) => {
+        qSum += Math.max(0, Number(card.querySelector(".m-qty").value) || 0);
+        rSum += Math.max(0, Number(card.querySelector(".m-rej").value) || 0);
+      });
+      document.getElementById("sumQty").textContent = qSum;
+      document.getElementById("sumRej").textContent = rSum;
+      document.getElementById("sumNet").textContent = qSum - rSum;
+    }
+
+    toggleStaffBtn.addEventListener("click", () => {
+      addStaffBox.classList.toggle("hidden");
+      if (!addStaffBox.classList.contains("hidden")) newStaffNameInput.focus();
+    });
+
+    saveStaffBtn.addEventListener("click", async () => {
+      const name = newStaffNameInput.value.trim();
+      if (!name) return;
+      saveStaffBtn.disabled = true;
+      saveStaffBtn.textContent = "...";
+      try {
+        await addDoc(empCol, { name, createdAt: serverTimestamp() });
+        if (!firestoreEmployees.includes(name)) firestoreEmployees.push(name);
+        newStaffNameInput.value = "";
+        addStaffBox.classList.add("hidden");
+        renderStaffOptions(name);
+        showMessage(`✔ Staff "${name}" added!`);
+      } catch (err) {
+        showMessage("Failed to add staff: " + err.message, true);
+      } finally {
+        saveStaffBtn.disabled = false;
+        saveStaffBtn.textContent = "Add";
+      }
+    });
+
+    addModelBtn.addEventListener("click", () => createModelRow());
+
+    document.getElementById("entryForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const entryDate = entryDateInput.value;
+      const enteredBy = enteredByInput.value.trim();
+      const worker = workerSelect.value.trim();
+
+      if (!entryDate) {
+        showMessage("Please select an entry date.", true);
+        return;
+      }
+      if (!enteredBy) {
+        showMessage("Please enter who is entering this data.", true);
+        return;
+      }
+      if (!worker) {
+        showMessage("Please select a staff member.", true);
+        return;
+      }
+
+      const items = [];
+      modelRowsContainer.querySelectorAll(".model-card").forEach((card) => {
+        const model = card.querySelector(".m-name").value.trim() || "Unknown";
+        const qty = Math.max(0, Number(card.querySelector(".m-qty").value) || 0);
+        const reject = Math.max(0, Number(card.querySelector(".m-rej").value) || 0);
+        if (qty > 0 || reject > 0) {
+          items.push({ model, qty, reject });
+        }
+      });
+
+      if (!items.length) {
+        showMessage("Enter production or rejection quantity for at least one model.", true);
+        return;
+      }
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = "⏳ Saving to Firestore...";
+
+      try {
+        try {
+          localStorage.setItem(ENTERED_BY_KEY, enteredBy);
+        } catch (_) {}
+
+        await addDoc(prodCol, {
+          entryDate,
+          worker,
+          enteredBy,
+          items,
+          createdAt: serverTimestamp()
+        });
+
+        modelRowsContainer.innerHTML = "";
+        createModelRow();
+        showMessage(`✔ Saved live entry for ${worker} (${items.length} model row(s))!`);
+      } catch (err) {
+        showMessage("Save failed (check internet / Firestore): " + err.message, true);
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "💾 Save & Send Live";
+      }
+    });
+
+    function renderRecentTable() {
+      if (!recentRecords.length) {
+        recentBody.innerHTML = `<tr><td colspan="5">No entries found yet.</td></tr>`;
+        return;
+      }
+      recentBody.innerHTML = recentRecords.map((r) => {
+        const items = Array.isArray(r.items) ? r.items : [];
+        const q = items.reduce((s, i) => s + (Number(i.qty) || 0), 0);
+        const rej = items.reduce((s, i) => s + (Number(i.reject) || 0), 0);
+        const desc = items.map((i) => `${esc(i.model || "-")} (${Number(i.qty) || 0}/${Number(i.reject) || 0})`).join(", ") || "-";
+        return `
+          <tr>
+            <td>${esc(fmtDate(r.entryDate))}</td>
+            <td><b>${esc(r.worker || "-")}</b></td>
+            <td>${desc}</td>
+            <td class="num-r"><b>${q}</b></td>
+            <td class="num-r" style="color:#dc2626;"><b>${rej}</b></td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    document.querySelectorAll(".nav-tab").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".nav-tab").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        const isEntry = btn.dataset.tab === "entry";
+        document.getElementById("tabEntry").classList.toggle("hidden", !isEntry);
+        document.getElementById("tabRecent").classList.toggle("hidden", isEntry);
+      });
+    });
+
+    // Init
+    entryDateInput.value = todayYmd();
+    try {
+      enteredByInput.value = localStorage.getItem(ENTERED_BY_KEY) || "";
+    } catch (_) {}
+    renderStaffOptions();
+    createModelRow();
+
+    onSnapshot(empCol, (snap) => {
+      firestoreEmployees = [];
+      snap.forEach((d) => {
+        const n = d.data()?.name;
+        if (typeof n === "string" && n.trim()) firestoreEmployees.push(n.trim());
+      });
+      renderStaffOptions();
+    });
+
+    onSnapshot(query(prodCol, orderBy("createdAt", "desc"), limit(30)), (snap) => {
+      recentRecords = [];
+      snap.forEach((d) => {
+        recentRecords.push({ id: d.id, ...d.data() });
+      });
+      connBadge.textContent = "Firestore Cloud Live";
+      connBadge.classList.remove("err");
+      renderStaffOptions();
+      renderModelSuggestions();
+      renderRecentTable();
+    }, (err) => {
+      connBadge.textContent = "Connection Error";
+      connBadge.classList.add("err");
+      showMessage("Firestore connection issue: " + err.message, true);
+    });
+  </script>
+</body>
+</html>
