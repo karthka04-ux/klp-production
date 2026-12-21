@@ -11,16 +11,12 @@
       --blue2: #2563eb;
       --teal: #0f766e;
       --red: #dc2626;
-      --amber: #d97706;
       --bg: #f1f5f9;
       --card: #ffffff;
       --line: #cbd5e1;
       --muted: #475569;
     }
-    * {
-      box-sizing: border-box;
-      -webkit-tap-highlight-color: transparent;
-    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
     body {
       font-family: Arial, sans-serif;
       background: var(--bg);
@@ -28,10 +24,7 @@
       margin: 0;
       padding: 14px 12px 32px;
     }
-    .container {
-      max-width: 760px;
-      margin: 0 auto;
-    }
+    .container { max-width: 760px; margin: 0 auto; }
     .navy-banner {
       background: linear-gradient(135deg, var(--navy), var(--blue));
       color: #ffffff;
@@ -41,30 +34,10 @@
       margin-bottom: 12px;
       box-shadow: 0 4px 12px rgba(15, 23, 42, 0.22);
     }
-    .navy-banner h1 {
-      margin: 0;
-      font-size: 20px;
-      letter-spacing: 0.4px;
-      text-transform: uppercase;
-    }
-    .banner-sub {
-      margin: 5px 0 0;
-      font-size: 13px;
-      font-weight: bold;
-      color: #e2e8f0;
-    }
-    .banner-loc {
-      margin: 4px 0 0;
-      font-size: 11.5px;
-      color: #cbd5e1;
-    }
-    .pill-row {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 10px;
-    }
+    .navy-banner h1 { margin: 0; font-size: 20px; letter-spacing: 0.4px; text-transform: uppercase; }
+    .banner-sub { margin: 5px 0 0; font-size: 13px; font-weight: bold; color: #e2e8f0; }
+    .banner-loc { margin: 4px 0 0; font-size: 11.5px; color: #cbd5e1; }
+    .pill-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
     .clock-pill {
       background: rgba(15, 23, 42, 0.55);
       border: 1px solid rgba(255, 255, 255, 0.22);
@@ -83,17 +56,8 @@
       font-size: 11.5px;
       font-weight: bold;
     }
-    .live-pill.err {
-      background: rgba(239, 68, 68, 0.22);
-      border-color: #f87171;
-      color: #fecaca;
-    }
-    .top-nav {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8px;
-      margin-bottom: 12px;
-    }
+    .live-pill.err { background: rgba(239, 68, 68, 0.22); border-color: #f87171; color: #fecaca; }
+    .top-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; }
     .nav-tab {
       background: #ffffff;
       color: var(--blue);
@@ -104,11 +68,7 @@
       font-weight: bold;
       cursor: pointer;
     }
-    .nav-tab.active {
-      background: var(--blue);
-      color: #ffffff;
-      border-color: var(--blue);
-    }
+    .nav-tab.active { background: var(--blue); color: #ffffff; border-color: var(--blue); }
     .card {
       background: var(--card);
       border: 1px solid #e2e8f0;
@@ -124,49 +84,31 @@
       margin: 0 0 10px;
       padding-bottom: 6px;
       border-bottom: 1px solid #e2e8f0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
     }
-    .grid-2 {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-    }
-    .form-group {
-      margin-bottom: 12px;
-    }
-    label {
-      display: block;
+    .btn-lock-staff {
+      background: #fee2e2;
+      color: #991b1b;
+      border: 1px solid #fca5a5;
+      border-radius: 7px;
+      padding: 5px 10px;
       font-size: 12px;
       font-weight: bold;
-      color: #334155;
-      margin-bottom: 4px;
+      cursor: pointer;
     }
-    input, select, button {
-      font-family: inherit;
-      font-size: 14px;
-      border-radius: 8px;
-      border: 1px solid var(--line);
-    }
-    input, select {
-      width: 100%;
-      padding: 10px;
-      background: #ffffff;
-      color: var(--navy);
-      min-height: 44px;
-    }
-    input:focus, select:focus {
-      outline: none;
-      border-color: var(--blue2);
-      box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.14);
-    }
-    .staff-row {
-      display: flex;
-      gap: 8px;
-      align-items: stretch;
-    }
-    .staff-row select {
-      flex: 1;
-      min-width: 0;
-    }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .form-group { margin-bottom: 12px; }
+    label { display: block; font-size: 12px; font-weight: bold; color: #334155; margin-bottom: 4px; }
+    input, select, button { font-family: inherit; font-size: 14px; border-radius: 8px; border: 1px solid var(--line); }
+    input, select { width: 100%; padding: 10px; background: #ffffff; color: var(--navy); min-height: 44px; }
+    input[readonly] { background: #f8fafc; color: #334155; }
+    input:focus, select:focus { outline: none; border-color: var(--blue2); box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.14); }
+    .staff-row { display: flex; gap: 8px; align-items: stretch; }
+    .staff-row select { flex: 1; min-width: 0; }
     .btn-mini {
       background: #eef2ff;
       color: var(--blue);
@@ -179,6 +121,7 @@
     }
     .add-staff-box {
       display: flex;
+      flex-wrap: wrap;
       gap: 8px;
       margin-top: 8px;
       padding: 8px;
@@ -186,11 +129,7 @@
       border: 1px solid #cbd5e1;
       border-radius: 8px;
     }
-    .add-staff-box input {
-      min-height: 38px;
-      padding: 7px 9px;
-      font-size: 13px;
-    }
+    .add-staff-box input { flex: 1; min-width: 110px; min-height: 38px; padding: 7px 9px; font-size: 13px; }
     .btn-save-staff {
       background: var(--blue2);
       color: #ffffff;
@@ -208,16 +147,8 @@
       padding: 10px;
       margin-bottom: 10px;
     }
-    .model-top {
-      display: flex;
-      gap: 8px;
-      align-items: center;
-      margin-bottom: 8px;
-    }
-    .model-top input {
-      flex: 1;
-      min-width: 0;
-    }
+    .model-top { display: flex; gap: 8px; align-items: center; margin-bottom: 8px; }
+    .model-top input { flex: 1; min-width: 0; }
     .btn-rm {
       background: #fee2e2;
       color: var(--red);
@@ -227,11 +158,7 @@
       min-height: 44px;
       cursor: pointer;
     }
-    .nums-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8px;
-    }
+    .nums-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
     .btn-add-row {
       width: 100%;
       padding: 11px;
@@ -242,12 +169,7 @@
       cursor: pointer;
       min-height: 44px;
     }
-    .totals-box {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 8px;
-      margin: 12px 0;
-    }
+    .totals-box { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; }
     .tot-item {
       background: #f1f5f9;
       border: 1px solid #cbd5e1;
@@ -255,18 +177,8 @@
       padding: 10px 6px;
       text-align: center;
     }
-    .tot-item span {
-      display: block;
-      font-size: 11.5px;
-      color: var(--muted);
-      font-weight: bold;
-    }
-    .tot-item b {
-      display: block;
-      font-size: 19px;
-      margin-top: 2px;
-      color: var(--blue);
-    }
+    .tot-item span { display: block; font-size: 11.5px; color: var(--muted); font-weight: bold; }
+    .tot-item b { display: block; font-size: 19px; margin-top: 2px; color: var(--blue); }
     .tot-item.rej b { color: var(--red); }
     .tot-item.net b { color: var(--teal); }
     .btn-submit {
@@ -281,66 +193,63 @@
       min-height: 48px;
       box-shadow: 0 3px 8px rgba(30, 58, 138, 0.22);
     }
-    .btn-submit:disabled {
-      opacity: 0.65;
-      cursor: not-allowed;
-    }
-    .msg-box {
-      margin-top: 10px;
-      padding: 10px 12px;
-      border-radius: 8px;
-      font-size: 13px;
-      font-weight: bold;
-      display: none;
-    }
+    .btn-submit:disabled { opacity: 0.65; cursor: not-allowed; }
+    .msg-box { margin-top: 10px; padding: 10px 12px; border-radius: 8px; font-size: 13px; font-weight: bold; display: none; }
     .msg-box.show { display: block; }
-    .msg-ok {
-      background: #dcfce7;
-      color: #14532d;
-      border: 1px solid #4ade80;
-    }
-    .msg-err {
-      background: #fee2e2;
-      color: #7f1d1d;
-      border: 1px solid #f87171;
-    }
-    .table-wrap {
-      overflow-x: auto;
-      border: 1px solid #e2e8f0;
-      border-radius: 10px;
-    }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 13px;
-      min-width: 520px;
-    }
-    th {
-      background: var(--blue);
-      color: #ffffff;
-      text-align: left;
-      padding: 9px 8px;
-      white-space: nowrap;
-    }
-    td {
-      padding: 8px;
-      border-bottom: 1px solid #e5e7eb;
-    }
+    .msg-ok { background: #dcfce7; color: #14532d; border: 1px solid #4ade80; }
+    .msg-err { background: #fee2e2; color: #7f1d1d; border: 1px solid #f87171; }
+    .table-wrap { overflow-x: auto; border: 1px solid #e2e8f0; border-radius: 10px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 520px; }
+    th { background: var(--blue); color: #ffffff; text-align: left; padding: 9px 8px; white-space: nowrap; }
+    td { padding: 8px; border-bottom: 1px solid #e5e7eb; }
     tr:nth-child(even) td { background: #f8fafc; }
     .num-r { text-align: right; }
-    .note {
-      font-size: 12px;
-      color: var(--muted);
-      margin: 8px 0 0;
-      line-height: 1.45;
-    }
+    .note { font-size: 12px; color: var(--muted); margin: 8px 0 0; line-height: 1.45; }
     .hidden { display: none !important; }
-    @media (max-width: 520px) {
-      .grid-2 { grid-template-columns: 1fr; }
+    #staffLoginOverlay {
+      position: fixed;
+      inset: 0;
+      background: linear-gradient(135deg, var(--navy), var(--blue));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 9999;
     }
+    .login-card {
+      background: #ffffff;
+      width: 100%;
+      max-width: 370px;
+      border-radius: 14px;
+      padding: 22px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+    }
+    @media (max-width: 520px) { .grid-2 { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
+  <!-- STAFF PIN LOGIN GATE -->
+  <div id="staffLoginOverlay">
+    <div class="login-card">
+      <h2 style="margin:0;color:#1e3a8a;font-size:19px;text-align:center;">KLP STAFF LOGIN</h2>
+      <p style="margin:6px 0 14px;font-size:12px;color:#64748b;text-align:center;">Select your name &amp; enter PIN assigned by Owner</p>
+      <form id="staffLoginForm">
+        <div class="form-group">
+          <label for="loginStaffSelect">Staff Name</label>
+          <select id="loginStaffSelect" required>
+            <option value="">-- Select Staff --</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="loginStaffPin">PIN / Password</label>
+          <input type="password" id="loginStaffPin" required placeholder="e.g. 01" />
+        </div>
+        <button type="submit" id="staffLoginBtn" class="btn-submit">Login</button>
+      </form>
+      <div id="staffLoginErr" style="margin-top:10px;font-size:12.5px;color:#dc2626;font-weight:bold;text-align:center;"></div>
+    </div>
+  </div>
+
   <div class="container">
     <div class="navy-banner">
       <h1>KLP GLOBAL ENTERPRISES</h1>
@@ -360,7 +269,10 @@
     <!-- TAB 1: ENTRY -->
     <div id="tabEntry">
       <form id="entryForm" class="card">
-        <div class="sec-title">Production &amp; Rejection Entry</div>
+        <div class="sec-title">
+          <span>Production &amp; Rejection Entry</span>
+          <button type="button" id="staffLogoutBtn" class="btn-lock-staff">🔒 Staff Logout</button>
+        </div>
 
         <div class="grid-2">
           <div class="form-group">
@@ -368,8 +280,8 @@
             <input type="date" id="entryDate" required />
           </div>
           <div class="form-group">
-            <label for="enteredBy">Entered By (Your Name)</label>
-            <input type="text" id="enteredBy" placeholder="e.g. Karthick / Supervisor" required />
+            <label for="enteredBy">Entered By (Logged-in Staff)</label>
+            <input type="text" id="enteredBy" readonly required />
           </div>
         </div>
 
@@ -382,7 +294,8 @@
             <button type="button" id="toggleStaffBtn" class="btn-mini">+ New Staff</button>
           </div>
           <div id="addStaffBox" class="add-staff-box hidden">
-            <input type="text" id="newStaffName" placeholder="Enter new staff name" />
+            <input type="text" id="newStaffName" placeholder="Staff name" />
+            <input type="text" id="newStaffPin" placeholder="PIN (e.g. 06)" style="max-width:110px;" />
             <button type="button" id="saveStaffBtn" class="btn-save-staff">Add</button>
           </div>
         </div>
@@ -432,9 +345,12 @@
 
   <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-app.js";
+    import { getAuth, signInAnonymously, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-auth.js";
     import {
       getFirestore,
       collection,
+      doc,
+      setDoc,
       addDoc,
       onSnapshot,
       query,
@@ -454,15 +370,31 @@
     };
 
     const app = initializeApp(firebaseConfig);
+    const auth = getAuth(app);
     const db = getFirestore(app);
     const prodCol = collection(db, "production");
     const empCol = collection(db, "employees");
 
-    const defaultEmployees = ["Geetha", "Bhavani", "Latha", "Surekha", "Lalitha"];
-    const ENTERED_BY_KEY = "klp_staff_entered_by";
+    const defaultEmployees = [
+      { name: "Geetha", pin: "01", active: true },
+      { name: "Latha", pin: "02", active: true },
+      { name: "Bhavani", pin: "03", active: true },
+      { name: "Surekha", pin: "04", active: true },
+      { name: "Lalitha", pin: "05", active: true }
+    ];
+    const SESSION_KEY = "klp_logged_staff_name";
 
     let firestoreEmployees = [];
     let recentRecords = [];
+    let loggedInStaff = "";
+    let authReady = false;
+
+    const staffLoginOverlay = document.getElementById("staffLoginOverlay");
+    const staffLoginForm = document.getElementById("staffLoginForm");
+    const loginStaffSelect = document.getElementById("loginStaffSelect");
+    const loginStaffPin = document.getElementById("loginStaffPin");
+    const staffLoginErr = document.getElementById("staffLoginErr");
+    const staffLogoutBtn = document.getElementById("staffLogoutBtn");
 
     const liveClock = document.getElementById("liveClock");
     const connBadge = document.getElementById("connBadge");
@@ -472,6 +404,7 @@
     const toggleStaffBtn = document.getElementById("toggleStaffBtn");
     const addStaffBox = document.getElementById("addStaffBox");
     const newStaffNameInput = document.getElementById("newStaffName");
+    const newStaffPinInput = document.getElementById("newStaffPin");
     const saveStaffBtn = document.getElementById("saveStaffBtn");
     const modelRowsContainer = document.getElementById("modelRowsContainer");
     const modelSuggestions = document.getElementById("modelSuggestions");
@@ -480,25 +413,21 @@
     const formMsg = document.getElementById("formMsg");
     const recentBody = document.getElementById("recentBody");
 
+    function slugId(name) {
+      return String(name || "").trim().toLowerCase().replace(/[^a-z0-9]+/g, "_") || "staff";
+    }
     function todayYmd() {
       const n = new Date();
       return `${n.getFullYear()}-${String(n.getMonth() + 1).padStart(2, "0")}-${String(n.getDate()).padStart(2, "0")}`;
     }
-
     function fmtDate(dStr) {
       if (!dStr) return "-";
       const p = String(dStr).split("-");
       return p.length === 3 ? `${p[2]}/${p[1]}/${p[0]}` : dStr;
     }
-
     function esc(s) {
-      return String(s ?? "")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;");
+      return String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
     }
-
     function showMessage(text, isError = false) {
       formMsg.textContent = text;
       formMsg.className = "msg-box show " + (isError ? "msg-err" : "msg-ok");
@@ -517,26 +446,96 @@
     updateClock();
     setInterval(updateClock, 1000);
 
+    function getMergedEmployees() {
+      const map = new Map();
+      defaultEmployees.forEach((e) => map.set(slugId(e.name), { ...e }));
+      firestoreEmployees.forEach((e) => {
+        if (!e.name) return;
+        map.set(slugId(e.name), { name: e.name, pin: String(e.pin ?? ""), active: e.active !== false });
+      });
+      return Array.from(map.values());
+    }
+
+    function applySessionState() {
+      const merged = getMergedEmployees();
+      const profile = merged.find((e) => e.name.toLowerCase() === loggedInStaff.toLowerCase());
+      if (loggedInStaff && profile && profile.active !== false) {
+        staffLoginOverlay.classList.add("hidden");
+        enteredByInput.value = profile.name;
+        if (!workerSelect.value) workerSelect.value = profile.name;
+      } else {
+        if (loggedInStaff && profile && profile.active === false) {
+          staffLoginErr.textContent = `Account locked for ${profile.name}. Contact Owner.`;
+        }
+        loggedInStaff = "";
+        try { sessionStorage.removeItem(SESSION_KEY); } catch (_) {}
+        staffLoginOverlay.classList.remove("hidden");
+      }
+    }
+
     function renderStaffOptions(selectName = "") {
-      const current = selectName || workerSelect.value;
-      const merged = Array.from(
-        new Set([...defaultEmployees, ...firestoreEmployees, ...recentRecords.map((r) => r.worker).filter(Boolean)])
-      );
-      workerSelect.innerHTML = `<option value="">-- Select Staff --</option>`;
-      merged.forEach((name) => {
+      const merged = getMergedEmployees();
+      const curLogin = loginStaffSelect.value || loggedInStaff;
+      loginStaffSelect.innerHTML = `<option value="">-- Select Staff --</option>`;
+      merged.forEach((e) => {
         const opt = document.createElement("option");
-        opt.value = name;
-        opt.textContent = name;
-        if (name === current) opt.selected = true;
+        opt.value = e.name;
+        opt.textContent = e.active === false ? `${e.name} (Locked)` : e.name;
+        if (e.name.toLowerCase() === curLogin.toLowerCase()) opt.selected = true;
+        loginStaffSelect.appendChild(opt);
+      });
+
+      const currentWorker = selectName || workerSelect.value || loggedInStaff;
+      workerSelect.innerHTML = `<option value="">-- Select Staff --</option>`;
+      merged.filter((e) => e.active !== false).forEach((e) => {
+        const opt = document.createElement("option");
+        opt.value = e.name;
+        opt.textContent = e.name;
+        if (e.name === currentWorker) opt.selected = true;
         workerSelect.appendChild(opt);
       });
+      applySessionState();
     }
+
+    staffLoginForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      staffLoginErr.textContent = "";
+      const selectedName = loginStaffSelect.value.trim();
+      const enteredPin = loginStaffPin.value.trim();
+      const profile = getMergedEmployees().find((emp) => emp.name.toLowerCase() === selectedName.toLowerCase());
+
+      if (!profile) {
+        staffLoginErr.textContent = "Invalid staff name.";
+        return;
+      }
+      if (profile.active === false) {
+        staffLoginErr.textContent = "Your access is LOCKED by Owner. Contact supervisor.";
+        return;
+      }
+      if (!profile.pin || String(profile.pin) !== enteredPin) {
+        staffLoginErr.textContent = "Wrong PIN / Password. Try again.";
+        return;
+      }
+
+      loggedInStaff = profile.name;
+      try { sessionStorage.setItem(SESSION_KEY, profile.name); } catch (_) {}
+      loginStaffPin.value = "";
+      enteredByInput.value = profile.name;
+      workerSelect.value = profile.name;
+      staffLoginOverlay.classList.add("hidden");
+    });
+
+    staffLogoutBtn.addEventListener("click", () => {
+      loggedInStaff = "";
+      try { sessionStorage.removeItem(SESSION_KEY); } catch (_) {}
+      loginStaffPin.value = "";
+      staffLoginErr.textContent = "";
+      staffLoginOverlay.classList.remove("hidden");
+    });
 
     function renderModelSuggestions() {
       const models = Array.from(
-        new Set(
-          recentRecords.flatMap((r) => (r.items || []).map((i) => String(i.model || "").trim()).filter(Boolean))
-        )
+        new Set(recentRecords.flatMap((r) => (r.items || []).map((i) => String(i.model || "").trim()).filter(Boolean)))
       );
       modelSuggestions.innerHTML = models.map((m) => `<option value="${esc(m)}"></option>`).join("");
     }
@@ -573,8 +572,7 @@
     }
 
     function recalcTotals() {
-      let qSum = 0;
-      let rSum = 0;
+      let qSum = 0, rSum = 0;
       modelRowsContainer.querySelectorAll(".model-card").forEach((card) => {
         qSum += Math.max(0, Number(card.querySelector(".m-qty").value) || 0);
         rSum += Math.max(0, Number(card.querySelector(".m-rej").value) || 0);
@@ -591,16 +589,20 @@
 
     saveStaffBtn.addEventListener("click", async () => {
       const name = newStaffNameInput.value.trim();
-      if (!name) return;
+      const pin = newStaffPinInput.value.trim();
+      if (!name || !pin) {
+        showMessage("Enter both Staff Name and PIN.", true);
+        return;
+      }
       saveStaffBtn.disabled = true;
       saveStaffBtn.textContent = "...";
       try {
-        await addDoc(empCol, { name, createdAt: serverTimestamp() });
-        if (!firestoreEmployees.includes(name)) firestoreEmployees.push(name);
+        await setDoc(doc(empCol, slugId(name)), { name, pin, active: true, createdAt: serverTimestamp() }, { merge: true });
         newStaffNameInput.value = "";
+        newStaffPinInput.value = "";
         addStaffBox.classList.add("hidden");
         renderStaffOptions(name);
-        showMessage(`✔ Staff "${name}" added!`);
+        showMessage(`✔ Staff "${name}" added with PIN.`);
       } catch (err) {
         showMessage("Failed to add staff: " + err.message, true);
       } finally {
@@ -613,20 +615,16 @@
 
     document.getElementById("entryForm").addEventListener("submit", async (e) => {
       e.preventDefault();
+      if (!loggedInStaff) {
+        staffLoginOverlay.classList.remove("hidden");
+        return;
+      }
       const entryDate = entryDateInput.value;
-      const enteredBy = enteredByInput.value.trim();
+      const enteredBy = enteredByInput.value.trim() || loggedInStaff;
       const worker = workerSelect.value.trim();
 
-      if (!entryDate) {
-        showMessage("Please select an entry date.", true);
-        return;
-      }
-      if (!enteredBy) {
-        showMessage("Please enter who is entering this data.", true);
-        return;
-      }
-      if (!worker) {
-        showMessage("Please select a staff member.", true);
+      if (!entryDate || !worker) {
+        showMessage("Select entry date and staff member.", true);
         return;
       }
 
@@ -635,9 +633,7 @@
         const model = card.querySelector(".m-name").value.trim() || "Unknown";
         const qty = Math.max(0, Number(card.querySelector(".m-qty").value) || 0);
         const reject = Math.max(0, Number(card.querySelector(".m-rej").value) || 0);
-        if (qty > 0 || reject > 0) {
-          items.push({ model, qty, reject });
-        }
+        if (qty > 0 || reject > 0) items.push({ model, qty, reject });
       });
 
       if (!items.length) {
@@ -647,25 +643,13 @@
 
       submitBtn.disabled = true;
       submitBtn.textContent = "⏳ Saving to Firestore...";
-
       try {
-        try {
-          localStorage.setItem(ENTERED_BY_KEY, enteredBy);
-        } catch (_) {}
-
-        await addDoc(prodCol, {
-          entryDate,
-          worker,
-          enteredBy,
-          items,
-          createdAt: serverTimestamp()
-        });
-
+        await addDoc(prodCol, { entryDate, worker, enteredBy, items, createdAt: serverTimestamp() });
         modelRowsContainer.innerHTML = "";
         createModelRow();
         showMessage(`✔ Saved live entry for ${worker} (${items.length} model row(s))!`);
       } catch (err) {
-        showMessage("Save failed (check internet / Firestore): " + err.message, true);
+        showMessage("Save failed: " + err.message, true);
       } finally {
         submitBtn.disabled = false;
         submitBtn.textContent = "💾 Save & Send Live";
@@ -682,15 +666,7 @@
         const q = items.reduce((s, i) => s + (Number(i.qty) || 0), 0);
         const rej = items.reduce((s, i) => s + (Number(i.reject) || 0), 0);
         const desc = items.map((i) => `${esc(i.model || "-")} (${Number(i.qty) || 0}/${Number(i.reject) || 0})`).join(", ") || "-";
-        return `
-          <tr>
-            <td>${esc(fmtDate(r.entryDate))}</td>
-            <td><b>${esc(r.worker || "-")}</b></td>
-            <td>${desc}</td>
-            <td class="num-r"><b>${q}</b></td>
-            <td class="num-r" style="color:#dc2626;"><b>${rej}</b></td>
-          </tr>
-        `;
+        return `<tr><td>${esc(fmtDate(r.entryDate))}</td><td><b>${esc(r.worker || "-")}</b></td><td>${desc}</td><td class="num-r"><b>${q}</b></td><td class="num-r" style="color:#dc2626;"><b>${rej}</b></td></tr>`;
       }).join("");
     }
 
@@ -704,37 +680,42 @@
       });
     });
 
-    // Init
     entryDateInput.value = todayYmd();
-    try {
-      enteredByInput.value = localStorage.getItem(ENTERED_BY_KEY) || "";
-    } catch (_) {}
+    try { loggedInStaff = sessionStorage.getItem(SESSION_KEY) || ""; } catch (_) {}
     renderStaffOptions();
     createModelRow();
 
-    onSnapshot(empCol, (snap) => {
-      firestoreEmployees = [];
-      snap.forEach((d) => {
-        const n = d.data()?.name;
-        if (typeof n === "string" && n.trim()) firestoreEmployees.push(n.trim());
+    function startFirestoreListeners() {
+      onSnapshot(empCol, (snap) => {
+        firestoreEmployees = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+        renderStaffOptions();
       });
-      renderStaffOptions();
-    });
 
-    onSnapshot(query(prodCol, orderBy("createdAt", "desc"), limit(30)), (snap) => {
-      recentRecords = [];
-      snap.forEach((d) => {
-        recentRecords.push({ id: d.id, ...d.data() });
+      onSnapshot(query(prodCol, orderBy("createdAt", "desc"), limit(30)), (snap) => {
+        recentRecords = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+        connBadge.textContent = "Firestore Cloud Live";
+        connBadge.classList.remove("err");
+        renderStaffOptions();
+        renderModelSuggestions();
+        renderRecentTable();
+      }, (err) => {
+        connBadge.textContent = "Connection Error";
+        connBadge.classList.add("err");
+        showMessage("Firestore connection issue: " + err.message, true);
       });
-      connBadge.textContent = "Firestore Cloud Live";
-      connBadge.classList.remove("err");
-      renderStaffOptions();
-      renderModelSuggestions();
-      renderRecentTable();
-    }, (err) => {
-      connBadge.textContent = "Connection Error";
-      connBadge.classList.add("err");
-      showMessage("Firestore connection issue: " + err.message, true);
+    }
+
+    onAuthStateChanged(auth, (user) => {
+      if (user && !authReady) {
+        authReady = true;
+        startFirestoreListeners();
+      } else if (!user) {
+        signInAnonymously(auth).catch((err) => {
+          connBadge.textContent = "Auth Error";
+          connBadge.classList.add("err");
+          staffLoginErr.textContent = "Anonymous Auth failed: " + err.message;
+        });
+      }
     });
   </script>
 </body>
