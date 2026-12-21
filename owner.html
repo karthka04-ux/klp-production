@@ -78,11 +78,6 @@
       align-items: center;
       gap: 10px;
       box-shadow: 0 4px 12px rgba(245, 158, 11, 0.18);
-      animation: pulseAlert 1.2s ease-in-out 2;
-    }
-    @keyframes pulseAlert {
-      0%, 100% { transform: scale(1); }
-      50% { transform: scale(1.01); }
     }
     .alert-banner-text {
       font-size: 13px;
@@ -123,7 +118,6 @@
       font-weight: bold;
       cursor: pointer;
       text-align: center;
-      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
     }
     .nav-tab.active {
       background: #1e3a8a;
@@ -146,9 +140,7 @@
       gap: 8px;
       margin-bottom: 10px;
     }
-    h2, h3, h4 {
-      margin: 0;
-    }
+    h2, h3, h4 { margin: 0; }
     .diag-box {
       background: #fef9c3;
       border: 1px solid #facc15;
@@ -160,95 +152,23 @@
       margin-bottom: 10px;
       word-break: break-word;
     }
-    .diag-ok {
-      background: #dcfce7;
-      border-color: #4ade80;
-      color: #14532d;
-    }
-    .diag-err {
-      background: #fee2e2;
-      border-color: #f87171;
-      color: #7f1d1d;
-    }
+    .diag-ok { background: #dcfce7; border-color: #4ade80; color: #14532d; }
+    .diag-err { background: #fee2e2; border-color: #f87171; color: #7f1d1d; }
     .action-bar {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
       margin-bottom: 10px;
     }
-    .btn-live {
-      background: #1e40af;
-      color: #ffffff;
-      border: none;
-      font-weight: bold;
-      cursor: pointer;
-      padding: 8px 13px;
-      border-radius: 8px;
-      font-size: 13px;
-    }
-    .btn-alert-toggle {
-      background: #0f766e;
-      color: #ffffff;
-      border: none;
-      font-weight: bold;
-      cursor: pointer;
-      padding: 8px 13px;
-      border-radius: 8px;
-      font-size: 13px;
-    }
-    .btn-alert-toggle.muted {
-      background: #64748b;
-    }
-    .btn-alert-test {
-      background: #d97706;
-      color: #ffffff;
-      border: none;
-      font-weight: bold;
-      cursor: pointer;
-      padding: 8px 13px;
-      border-radius: 8px;
-      font-size: 13px;
-    }
-    .btn-print {
-      background: #334155;
-      color: #ffffff;
-      border: none;
-      font-weight: bold;
-      cursor: pointer;
-      padding: 8px 13px;
-      border-radius: 8px;
-      font-size: 13px;
-    }
-    .btn-excel {
-      background: #15803d;
-      color: #ffffff;
-      border: none;
-      font-weight: bold;
-      cursor: pointer;
-      padding: 8px 13px;
-      border-radius: 8px;
-      font-size: 13px;
-    }
-    .btn-backup {
-      background: #ede9fe;
-      color: #5b21b6;
-      border: 1px solid #c4b5fd;
-      font-weight: bold;
-      cursor: pointer;
-      padding: 8px 13px;
-      border-radius: 8px;
-      font-size: 13px;
-    }
-    .btn-sec-print {
-      background: #1e3a8a;
-      color: #ffffff;
-      border: none;
-      font-weight: bold;
-      cursor: pointer;
-      padding: 6px 11px;
-      border-radius: 7px;
-      font-size: 12px;
-    }
+    .btn-live { background: #1e40af; color: #ffffff; border: none; font-weight: bold; cursor: pointer; padding: 8px 13px; border-radius: 8px; font-size: 13px; }
+    .btn-alert-toggle { background: #0f766e; color: #ffffff; border: none; font-weight: bold; cursor: pointer; padding: 8px 13px; border-radius: 8px; font-size: 13px; }
+    .btn-alert-toggle.muted { background: #64748b; }
+    .btn-alert-test { background: #d97706; color: #ffffff; border: none; font-weight: bold; cursor: pointer; padding: 8px 13px; border-radius: 8px; font-size: 13px; }
+    .btn-print { background: #334155; color: #ffffff; border: none; font-weight: bold; cursor: pointer; padding: 8px 13px; border-radius: 8px; font-size: 13px; }
+    .btn-excel { background: #15803d; color: #ffffff; border: none; font-weight: bold; cursor: pointer; padding: 8px 13px; border-radius: 8px; font-size: 13px; }
+    .btn-backup { background: #ede9fe; color: #5b21b6; border: 1px solid #c4b5fd; font-weight: bold; cursor: pointer; padding: 8px 13px; border-radius: 8px; font-size: 13px; }
+    .btn-logout { background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; font-weight: bold; cursor: pointer; padding: 8px 13px; border-radius: 8px; font-size: 13px; }
+    .btn-sec-print { background: #1e3a8a; color: #ffffff; border: none; font-weight: bold; cursor: pointer; padding: 6px 11px; border-radius: 7px; font-size: 12px; }
     .filter-grid {
       background: #f8fafc;
       border: 1px solid #cbd5e1;
@@ -266,562 +186,134 @@
       gap: 10px;
       align-items: end;
     }
-    .staff-control-row {
-      display: flex;
-      gap: 6px;
-      align-items: center;
-    }
-    .staff-control-row select {
-      flex: 1;
-      min-width: 0;
-    }
-    .btn-add-staff {
-      background: #1e3a8a;
-      color: #ffffff;
-      border: none;
-      font-weight: bold;
-      cursor: pointer;
-      padding: 8px 10px;
-      border-radius: 7px;
-      font-size: 12px;
-      white-space: nowrap;
-    }
+    .staff-control-row { display: flex; gap: 6px; align-items: center; }
+    .staff-control-row select { flex: 1; min-width: 0; }
+    .btn-add-staff { background: #1e3a8a; color: #ffffff; border: none; font-weight: bold; cursor: pointer; padding: 8px 10px; border-radius: 7px; font-size: 12px; white-space: nowrap; }
     .add-staff-inline {
       display: flex;
+      flex-wrap: wrap;
       gap: 6px;
       margin-top: 6px;
       background: #eef2ff;
-      padding: 7px;
+      padding: 8px;
       border-radius: 7px;
       border: 1px solid #c7d2fe;
     }
-    .add-staff-inline input {
-      flex: 1;
-      min-width: 0;
-      padding: 6px 8px;
-      font-size: 12px;
-    }
-    .btn-save-staff {
-      background: #1d4ed8;
-      color: #ffffff;
-      border: none;
-      font-weight: bold;
-      cursor: pointer;
-      padding: 6px 10px;
-      border-radius: 6px;
-      font-size: 12px;
-      white-space: nowrap;
-    }
-    label {
-      display: block;
-      font-weight: bold;
-      font-size: 12px;
-      margin-bottom: 4px;
-      color: #334155;
-    }
-    input, select, button {
-      padding: 8px 10px;
-      border-radius: 7px;
-      border: 1px solid #cbd5e1;
-      font-size: 13px;
-      box-sizing: border-box;
-      background: #ffffff;
-    }
-    .filter-grid select,
-    .filter-grid input,
-    .filter-grid-bottom input,
-    .filter-grid-bottom button {
-      width: 100%;
-    }
-    .btn-clear {
-      background: #475569;
-      color: #ffffff;
-      border: none;
-      font-weight: bold;
-      cursor: pointer;
-      white-space: nowrap;
-    }
-    .stats-2x2 {
+    .add-staff-inline input { flex: 1; min-width: 110px; padding: 6px 8px; font-size: 12px; }
+    .btn-save-staff { background: #1d4ed8; color: #ffffff; border: none; font-weight: bold; cursor: pointer; padding: 6px 10px; border-radius: 6px; font-size: 12px; white-space: nowrap; }
+    .staff-access-list {
+      margin-top: 10px;
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
-      margin-bottom: 14px;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 8px;
     }
-    .stat-card {
-      background: #ffffff;
-      border-radius: 12px;
-      padding: 15px 12px;
-      text-align: center;
-      border: 1px solid #e2e8f0;
-      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
-      border-bottom: 4px solid #1e3a8a;
+    .staff-access-item {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 8px;
+      padding: 8px 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
     }
+    .staff-access-item.locked { background: #fef2f2; border-color: #fca5a5; }
+    .btn-lock { background: #dc2626; color: #fff; border: none; border-radius: 6px; padding: 5px 8px; font-size: 11px; font-weight: bold; cursor: pointer; }
+    .btn-unlock { background: #15803d; color: #fff; border: none; border-radius: 6px; padding: 5px 8px; font-size: 11px; font-weight: bold; cursor: pointer; }
+    label { display: block; font-weight: bold; font-size: 12px; margin-bottom: 4px; color: #334155; }
+    input, select, button { padding: 8px 10px; border-radius: 7px; border: 1px solid #cbd5e1; font-size: 13px; box-sizing: border-box; background: #ffffff; }
+    .filter-grid select, .filter-grid input, .filter-grid-bottom input, .filter-grid-bottom button { width: 100%; }
+    .btn-clear { background: #475569; color: #ffffff; border: none; font-weight: bold; cursor: pointer; white-space: nowrap; }
+    .stats-2x2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 14px; }
+    .stat-card { background: #ffffff; border-radius: 12px; padding: 15px 12px; text-align: center; border: 1px solid #e2e8f0; border-bottom: 4px solid #1e3a8a; }
     .stat-card.red { border-bottom-color: #dc2626; }
     .stat-card.blue { border-bottom-color: #2563eb; }
     .stat-card.today-prod { border-bottom-color: #0f766e; }
     .stat-card.today-rej { border-bottom-color: #d97706; }
-    .stat-num {
-      font-size: 24px;
-      font-weight: bold;
-      color: #0f172a;
-    }
+    .stat-num { font-size: 24px; font-weight: bold; color: #0f172a; }
     .stat-card.red .stat-num { color: #dc2626; }
     .stat-card.blue .stat-num { color: #2563eb; }
     .stat-card.today-prod .stat-num { color: #0f766e; }
     .stat-card.today-rej .stat-num { color: #d97706; }
-    .stat-title {
-      font-size: 12px;
-      color: #64748b;
-      margin-top: 4px;
-      font-weight: 600;
-    }
-    .sec-label {
-      font-size: 12.5px;
-      font-weight: bold;
-      color: #1e3a8a;
-      margin: 10px 0 6px;
-    }
-    .hml-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
-      margin-bottom: 8px;
-    }
-    .hml-card {
-      border-radius: 10px;
-      padding: 12px;
-      border: 1px solid #94a3b8;
-      background: #f8fafc;
-    }
-    .hml-card.high {
-      border: 1px solid #4ade80;
-      border-left: 6px solid #15803d;
-      background: #bbf7d0;
-    }
-    .hml-card.med {
-      border: 1px solid #60a5fa;
-      border-left: 6px solid #1d4ed8;
-      background: #bfdbfe;
-    }
-    .hml-card.low {
-      border: 1px solid #fbbf24;
-      border-left: 6px solid #d97706;
-      background: #fde68a;
-    }
-    .hml-tag {
-      font-size: 11.5px;
-      font-weight: bold;
-      color: #0f172a;
-      text-transform: uppercase;
-      letter-spacing: 0.4px;
-    }
-    .hml-name {
-      font-size: 16px;
-      font-weight: bold;
-      color: #0f172a;
-      margin-top: 4px;
-    }
-    .hml-meta {
-      font-size: 12px;
-      color: #1e293b;
-      margin-top: 3px;
-      font-weight: 600;
-    }
-    .table-wrap {
-      overflow-x: auto;
-      border-radius: 10px;
-      border: 1px solid #e2e8f0;
-    }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 13px;
-      min-width: 660px;
-    }
-    th {
-      background: #1e3a8a;
-      color: #ffffff;
-      text-align: left;
-      padding: 9px 8px;
-      font-weight: bold;
-      white-space: nowrap;
-    }
-    td {
-      padding: 8px;
-      border-bottom: 1px solid #e5e7eb;
-      vertical-align: middle;
-    }
-    tr.total-row td {
-      background: #f1f5f9;
-      font-weight: bold;
-      color: #0f172a;
-      border-top: 2px solid #94a3b8;
-    }
-    .charts-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
-      margin-top: 10px;
-    }
-    .chart-box {
-      background: #ffffff;
-      border: 1px solid #cbd5e1;
-      border-radius: 10px;
-      padding: 12px;
-    }
-    .donut-wrap {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      flex-wrap: wrap;
-      margin-top: 10px;
-    }
-    .donut-ring {
-      width: 120px;
-      height: 120px;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      -webkit-print-color-adjust: exact;
-      print-color-adjust: exact;
-    }
-    .donut-hole {
-      width: 66px;
-      height: 66px;
-      border-radius: 50%;
-      background: #ffffff;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      font-size: 11px;
-      font-weight: bold;
-      text-align: center;
-    }
-    .legend-list {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      font-size: 12.5px;
-      flex: 1;
-      min-width: 140px;
-    }
-    .legend-item {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      font-weight: bold;
-    }
-    .legend-dot {
-      width: 10px;
-      height: 10px;
-      border-radius: 2px;
-      flex-shrink: 0;
-      -webkit-print-color-adjust: exact;
-      print-color-adjust: exact;
-    }
-    .growth-row {
-      margin-bottom: 10px;
-    }
-    .growth-top {
-      display: flex;
-      justify-content: space-between;
-      font-size: 12.5px;
-      font-weight: bold;
-      margin-bottom: 4px;
-      gap: 8px;
-    }
-    .bar-bg {
-      width: 100%;
-      height: 10px;
-      background: #e2e8f0;
-      border-radius: 6px;
-      overflow: hidden;
-      -webkit-print-color-adjust: exact;
-      print-color-adjust: exact;
-    }
-    .bar-fill {
-      height: 100%;
-      background: #1e3a8a;
-      border-radius: 6px;
-      -webkit-print-color-adjust: exact;
-      print-color-adjust: exact;
-    }
-    .bar-fill.blue { background: #2563eb; }
-    .step-list {
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
-      margin-top: 8px;
-    }
-    .step-item {
-      border-left: 4px solid #1e3a8a;
-      background: #f8fafc;
-      border-radius: 0 7px 7px 0;
-      padding: 7px 10px;
-      font-size: 12px;
-    }
-    .step-top {
-      display: flex;
-      justify-content: space-between;
-      font-weight: bold;
-      gap: 8px;
-    }
-    .btn-edit {
-      background: #2563eb;
-      color: #ffffff;
-      border: none;
-      font-weight: bold;
-      cursor: pointer;
-      padding: 5px 8px;
-      font-size: 11px;
-      border-radius: 5px;
-      margin-right: 4px;
-    }
-    .btn-del {
-      background: #dc2626;
-      color: #ffffff;
-      border: none;
-      font-weight: bold;
-      cursor: pointer;
-      padding: 5px 8px;
-      font-size: 11px;
-      border-radius: 5px;
-    }
-    .btn-small-add {
-      background: #1e3a8a;
-      color: #ffffff;
-      border: none;
-      font-weight: bold;
-      cursor: pointer;
-      padding: 6px 10px;
-      font-size: 12px;
-      border-radius: 6px;
-      margin-top: 8px;
-    }
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(15, 23, 42, 0.55);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-      z-index: 999;
-    }
-    .modal-card {
-      background: #ffffff;
-      width: 100%;
-      max-width: 650px;
-      max-height: 90vh;
-      overflow-y: auto;
-      border-radius: 12px;
-      padding: 16px;
-      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
-    }
-    .modal-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-      margin-top: 10px;
-    }
-    .edit-item-row {
-      display: grid;
-      grid-template-columns: 2fr 1fr 1fr auto;
-      gap: 8px;
-      background: #f8fafc;
-      padding: 8px;
-      border: 1px solid #e2e8f0;
-      border-radius: 6px;
-      margin-top: 8px;
-      align-items: center;
-    }
-    .modal-actions {
-      display: flex;
-      justify-content: flex-end;
-      gap: 8px;
-      margin-top: 14px;
-    }
-    .btn-save {
-      background: #1e3a8a;
-      color: #ffffff;
-      border: none;
-      font-weight: bold;
-      cursor: pointer;
-    }
-    .btn-cancel {
-      background: #64748b;
-      color: #ffffff;
-      border: none;
-      font-weight: bold;
-      cursor: pointer;
-    }
+    .stat-title { font-size: 12px; color: #64748b; margin-top: 4px; font-weight: 600; }
+    .sec-label { font-size: 12.5px; font-weight: bold; color: #1e3a8a; margin: 10px 0 6px; }
+    .hml-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 8px; }
+    .hml-card { border-radius: 10px; padding: 12px; border: 1px solid #94a3b8; background: #f8fafc; }
+    .hml-card.high { border-left: 6px solid #15803d; background: #bbf7d0; }
+    .hml-card.med { border-left: 6px solid #1d4ed8; background: #bfdbfe; }
+    .hml-card.low { border-left: 6px solid #d97706; background: #fde68a; }
+    .hml-tag { font-size: 11.5px; font-weight: bold; }
+    .hml-name { font-size: 16px; font-weight: bold; margin-top: 4px; }
+    .hml-meta { font-size: 12px; margin-top: 3px; font-weight: 600; }
+    .table-wrap { overflow-x: auto; border-radius: 10px; border: 1px solid #e2e8f0; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 660px; }
+    th { background: #1e3a8a; color: #ffffff; text-align: left; padding: 9px 8px; white-space: nowrap; }
+    td { padding: 8px; border-bottom: 1px solid #e5e7eb; }
+    tr.total-row td { background: #f1f5f9; font-weight: bold; border-top: 2px solid #94a3b8; }
+    .btn-edit { background: #2563eb; color: #fff; border: none; font-weight: bold; cursor: pointer; padding: 5px 8px; font-size: 11px; border-radius: 5px; margin-right: 4px; }
+    .btn-del { background: #dc2626; color: #fff; border: none; font-weight: bold; cursor: pointer; padding: 5px 8px; font-size: 11px; border-radius: 5px; }
+    .modal-backdrop { position: fixed; inset: 0; background: rgba(15, 23, 42, 0.55); display: flex; align-items: center; justify-content: center; padding: 16px; z-index: 999; }
+    .modal-card { background: #fff; width: 100%; max-width: 650px; max-height: 90vh; overflow-y: auto; border-radius: 12px; padding: 16px; }
+    .modal-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
+    .edit-item-row { display: grid; grid-template-columns: 2fr 1fr 1fr auto; gap: 8px; background: #f8fafc; padding: 8px; border: 1px solid #e2e8f0; border-radius: 6px; margin-top: 8px; align-items: center; }
+    .modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 14px; }
+    .btn-save { background: #1e3a8a; color: #fff; border: none; font-weight: bold; cursor: pointer; }
+    .btn-cancel { background: #64748b; color: #fff; border: none; font-weight: bold; cursor: pointer; }
     .hidden { display: none !important; }
-    .status-msg {
-      font-size: 12.5px;
-      font-weight: bold;
-      margin-top: 6px;
-    }
-
-    #directSecPrintHolder {
-      display: none;
-    }
-
-    @media print {
-      * {
-        -webkit-print-color-adjust: exact !important;
-        print-color-adjust: exact !important;
-        color-adjust: exact !important;
-      }
-      html, body {
-        background: #ffffff !important;
-        margin: 0 !important;
-        padding: 6px !important;
-        font-size: 11px !important;
-        height: auto !important;
-        min-height: 0 !important;
-        overflow: visible !important;
-      }
-      .top-nav, #controlsCard, #liveAlertBanner, .add-staff-inline,
-      .btn-sec-print, .btn-edit, .btn-del, #editModal, .diag-box, .no-print {
-        display: none !important;
-      }
-      .container, #directSecPrintHolder {
-        max-width: 100% !important;
-        width: 100% !important;
-        margin: 0 !important;
-      }
-      .navy-banner {
-        background: linear-gradient(135deg, #0f172a, #1e3a8a) !important;
-        color: #ffffff !important;
-        padding: 12px !important;
-        border-radius: 12px !important;
-        margin-bottom: 10px !important;
-      }
-      .card, .chart-box, .stat-card, .step-item {
-        background: #ffffff !important;
-        box-shadow: none !important;
-        margin-bottom: 8px !important;
-        break-inside: avoid;
-      }
-      .hml-card.high {
-        border: 1px solid #4ade80 !important;
-        border-left: 6px solid #15803d !important;
-        background: #bbf7d0 !important;
-      }
-      .hml-card.med {
-        border: 1px solid #60a5fa !important;
-        border-left: 6px solid #1d4ed8 !important;
-        background: #bfdbfe !important;
-      }
-      .hml-card.low {
-        border: 1px solid #fbbf24 !important;
-        border-left: 6px solid #d97706 !important;
-        background: #fde68a !important;
-      }
-      .stat-card {
-        border-bottom: 4px solid #1e3a8a !important;
-      }
-      .stat-card.red {
-        border-bottom-color: #dc2626 !important;
-      }
-      .stat-card.blue {
-        border-bottom-color: #2563eb !important;
-      }
-      .stat-card.today-prod {
-        border-bottom-color: #0f766e !important;
-      }
-      .stat-card.today-rej {
-        border-bottom-color: #d97706 !important;
-      }
-      .stat-card.red .stat-num {
-        color: #dc2626 !important;
-      }
-      .stat-card.blue .stat-num {
-        color: #2563eb !important;
-      }
-      .stat-card.today-prod .stat-num {
-        color: #0f766e !important;
-      }
-      .stat-card.today-rej .stat-num {
-        color: #d97706 !important;
-      }
-      .stats-2x2, .charts-grid {
-        display: grid !important;
-        grid-template-columns: repeat(2, 1fr) !important;
-        gap: 8px !important;
-      }
-      .hml-grid {
-        display: grid !important;
-        grid-template-columns: repeat(3, 1fr) !important;
-        gap: 8px !important;
-      }
-      .table-wrap {
-        overflow: visible !important;
-        border: 1px solid #cbd5e1 !important;
-      }
-      table {
-        min-width: 0 !important;
-        width: 100% !important;
-        font-size: 10px !important;
-        border-collapse: collapse !important;
-      }
-      th, td {
-        border: 1px solid #cbd5e1 !important;
-        padding: 5px 6px !important;
-      }
-      th {
-        background: #1e3a8a !important;
-        color: #ffffff !important;
-      }
-      tr.total-row td {
-        background: #f1f5f9 !important;
-        font-weight: bold !important;
-      }
-      .donut-ring, .legend-dot, .bar-fill {
-        -webkit-print-color-adjust: exact !important;
-        print-color-adjust: exact !important;
-      }
-      body.direct-sec-print .container {
-        display: none !important;
-      }
-      body.direct-sec-print #directSecPrintHolder {
-        display: block !important;
-      }
-    }
-
-    @media (max-width: 760px) {
-      .charts-grid, .hml-grid { grid-template-columns: 1fr; }
-      .filter-grid, .filter-grid-bottom { grid-template-columns: 1fr 1fr; }
-    }
-    @media (max-width: 560px) {
-      .filter-grid, .filter-grid-bottom { grid-template-columns: 1fr; }
-      .modal-grid { grid-template-columns: 1fr; }
-      .edit-item-row { grid-template-columns: 1fr 1fr; }
-    }
+    .status-msg { font-size: 12.5px; font-weight: bold; margin-top: 6px; }
+    .charts-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 10px; }
+    .chart-box { background: #fff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 12px; }
+    .donut-wrap { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-top: 10px; }
+    .donut-ring { width: 120px; height: 120px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .donut-hole { width: 66px; height: 66px; border-radius: 50%; background: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 11px; font-weight: bold; }
+    .legend-list { display: flex; flex-direction: column; gap: 6px; font-size: 12.5px; }
+    .legend-item { display: flex; align-items: center; gap: 6px; font-weight: bold; }
+    .legend-dot { width: 10px; height: 10px; border-radius: 2px; }
+    .growth-row { margin-bottom: 10px; }
+    .growth-top { display: flex; justify-content: space-between; font-size: 12.5px; font-weight: bold; margin-bottom: 4px; }
+    .bar-bg { width: 100%; height: 10px; background: #e2e8f0; border-radius: 6px; overflow: hidden; }
+    .bar-fill { height: 100%; background: #1e3a8a; border-radius: 6px; }
+    .bar-fill.blue { background: #2563eb; }
+    .step-list { display: flex; flex-direction: column; gap: 7px; margin-top: 8px; }
+    .step-item { border-left: 4px solid #1e3a8a; background: #f8fafc; border-radius: 0 7px 7px 0; padding: 7px 10px; font-size: 12px; }
+    .step-top { display: flex; justify-content: space-between; font-weight: bold; }
+    #loginOverlay { position: fixed; inset: 0; background: linear-gradient(135deg, #0f172a, #1e3a8a); display: flex; align-items: center; justify-content: center; padding: 16px; z-index: 9999; }
+    .login-box { background: #ffffff; width: 100%; max-width: 380px; border-radius: 14px; padding: 22px; box-shadow: 0 12px 30px rgba(0,0,0,0.35); text-align: center; }
+    @media (max-width: 760px) { .charts-grid, .hml-grid { grid-template-columns: 1fr; } .filter-grid, .filter-grid-bottom { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 560px) { .filter-grid, .filter-grid-bottom, .modal-grid { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
+  <!-- OWNER LOGIN GATE -->
+  <div id="loginOverlay">
+    <div class="login-box">
+      <h2 style="color:#1e3a8a;font-size:20px;">KLP GLOBAL ENTERPRISES</h2>
+      <p style="margin:6px 0 14px;font-size:12.5px;color:#64748b;">Owner Live Dashboard Login</p>
+      <form id="loginForm" style="text-align:left;">
+        <label for="loginEmail">Owner Email</label>
+        <input type="email" id="loginEmail" required placeholder="karthka04@gmail.com" style="width:100%;margin-bottom:10px;" />
+        <label for="loginPassword">Password</label>
+        <input type="password" id="loginPassword" required placeholder="Enter password" style="width:100%;margin-bottom:12px;" />
+        <button type="submit" style="width:100%;background:#1e3a8a;color:#fff;border:none;font-weight:bold;padding:10px;cursor:pointer;">Login</button>
+      </form>
+      <div style="margin:10px 0;font-size:12px;color:#64748b;">— OR —</div>
+      <button type="button" id="googleLoginBtn" style="width:100%;background:#fff;color:#0f172a;border:1.5px solid #cbd5e1;font-weight:bold;padding:10px;cursor:pointer;">Sign in with Google</button>
+      <div id="loginErrorMsg" style="margin-top:10px;font-size:12px;color:#dc2626;font-weight:bold;"></div>
+    </div>
+  </div>
+
   <div class="container">
     <div class="navy-banner">
       <h1>KLP GLOBAL ENTERPRISES</h1>
       <div class="banner-sub">Owner Live Dashboard — Date, Day, Name &amp; Model View</div>
       <div class="banner-loc">Sunguvarchatram, Kanchipuram District, Tamil Nadu</div>
-      <div>
-        <span id="liveClockPill" class="live-clock-pill">📅 --/--/---- | 🕒 --:--:--</span>
-      </div>
-      <div>
-        <span id="liveBannerBadge" class="live-sync-pill">Firestore Cloud Live Active</span>
-      </div>
+      <div><span id="liveClockPill" class="live-clock-pill">📅 --/--/---- | 🕒 --:--:--</span></div>
+      <div><span id="liveBannerBadge" class="live-sync-pill">Owner Auth Required</span></div>
     </div>
 
     <div id="liveAlertBanner" class="alert-banner hidden" role="alert">
-      <div id="liveAlertText" class="alert-banner-text" title="Click to view in Production tab">
-        🔔 New Staff Entry Received
-        <div id="liveAlertSub" class="alert-banner-sub"></div>
-      </div>
+      <div id="liveAlertText" class="alert-banner-text">🔔 New Staff Entry Received<div id="liveAlertSub" class="alert-banner-sub"></div></div>
       <button type="button" id="dismissAlertBtn" class="btn-alert-dismiss">Dismiss</button>
     </div>
 
@@ -832,7 +324,7 @@
     </div>
 
     <div id="controlsCard" class="card">
-      <div id="diagBox" class="diag-box">Live Status: Connecting to Firestore...</div>
+      <div id="diagBox" class="diag-box">Live Status: Waiting for Owner login...</div>
 
       <div class="action-bar">
         <button type="button" id="liveUpdateBtn" class="btn-live">Live Update</button>
@@ -841,6 +333,7 @@
         <button type="button" id="printAllBtn" class="btn-print">Print / PDF</button>
         <button type="button" id="exportCsvBtn" class="btn-excel">CSV</button>
         <button type="button" id="backupJsonBtn" class="btn-backup">Backup JSON</button>
+        <button type="button" id="logoutBtn" class="btn-logout">Logout</button>
       </div>
 
       <div class="filter-grid">
@@ -860,13 +353,12 @@
         <div>
           <label for="staffFilter">Staff / Name</label>
           <div class="staff-control-row">
-            <select id="staffFilter">
-              <option value="">All Staff</option>
-            </select>
+            <select id="staffFilter"><option value="">All Staff</option></select>
             <button type="button" id="toggleAddStaffBtn" class="btn-add-staff">+ Add Staff</button>
           </div>
           <div id="addStaffBox" class="add-staff-inline hidden">
-            <input type="text" id="newStaffInput" placeholder="New staff name" />
+            <input type="text" id="newStaffInput" placeholder="Name (e.g. Karthick)" />
+            <input type="text" id="newStaffPinInput" placeholder="PIN (e.g. 05)" style="max-width:95px;" />
             <button type="button" id="saveStaffBtn" class="btn-save-staff">Save</button>
           </div>
         </div>
@@ -878,20 +370,13 @@
       </div>
 
       <div class="filter-grid-bottom">
-        <div>
-          <label for="fromDate">From Date</label>
-          <input type="date" id="fromDate" />
-        </div>
-
-        <div>
-          <label for="toDate">To Date</label>
-          <input type="date" id="toDate" />
-        </div>
-
-        <div>
-          <button type="button" id="resetBtn" class="btn-clear">Reset All</button>
-        </div>
+        <div><label for="fromDate">From Date</label><input type="date" id="fromDate" /></div>
+        <div><label for="toDate">To Date</label><input type="date" id="toDate" /></div>
+        <div><button type="button" id="resetBtn" class="btn-clear">Reset All</button></div>
       </div>
+
+      <div class="sec-label" style="margin-top:12px;">Staff PIN &amp; Lock Control (Owner Only)</div>
+      <div id="staffAccessList" class="staff-access-list">Loading staff access...</div>
 
       <div id="statusMsg" class="status-msg"></div>
     </div>
@@ -899,157 +384,77 @@
     <!-- VIEW 1: DASHBOARD -->
     <div id="viewDashboard">
       <div id="statsCard" class="stats-2x2">
-        <div class="stat-card today-prod">
-          <div id="todayProdVal" class="stat-num">0</div>
-          <div class="stat-title">Today Production</div>
-        </div>
-        <div class="stat-card today-rej">
-          <div id="todayRejVal" class="stat-num">0</div>
-          <div class="stat-title">Today Rejection</div>
-        </div>
-        <div class="stat-card">
-          <div id="overallProdVal" class="stat-num">0</div>
-          <div class="stat-title">Overall Production</div>
-        </div>
-        <div class="stat-card red">
-          <div id="totalRejVal" class="stat-num">0</div>
-          <div class="stat-title">Total Rejection</div>
-        </div>
-        <div class="stat-card blue">
-          <div id="netProdVal" class="stat-num">0</div>
-          <div class="stat-title">Net Production</div>
-        </div>
-        <div class="stat-card">
-          <div id="modelEntriesVal" class="stat-num">0</div>
-          <div class="stat-title">Total Model Entries</div>
-        </div>
+        <div class="stat-card today-prod"><div id="todayProdVal" class="stat-num">0</div><div class="stat-title">Today Production</div></div>
+        <div class="stat-card today-rej"><div id="todayRejVal" class="stat-num">0</div><div class="stat-title">Today Rejection</div></div>
+        <div class="stat-card"><div id="overallProdVal" class="stat-num">0</div><div class="stat-title">Overall Production</div></div>
+        <div class="stat-card red"><div id="totalRejVal" class="stat-num">0</div><div class="stat-title">Total Rejection</div></div>
+        <div class="stat-card blue"><div id="netProdVal" class="stat-num">0</div><div class="stat-title">Net Production</div></div>
+        <div class="stat-card"><div id="modelEntriesVal" class="stat-num">0</div><div class="stat-title">Total Model Entries</div></div>
       </div>
 
       <div id="dashHmlCard" class="card">
-        <div class="header-row">
-          <h3>Category Level (High / Medium / Low)</h3>
-          <button type="button" id="printHmlBtn" class="btn-sec-print">Print Category</button>
-        </div>
-
-        <div class="sec-label">Model Running Level (High / Medium / Low)</div>
+        <div class="header-row"><h3>Category Level (High / Medium / Low)</h3><button type="button" id="printHmlBtn" class="btn-sec-print">Print Category</button></div>
+        <div class="sec-label">Model Running Level</div>
         <div id="dashModelHmlWrap" class="hml-grid">Loading...</div>
-
-        <div class="sec-label">Staff Category Level (High / Medium / Low)</div>
+        <div class="sec-label">Staff Category Level</div>
         <div id="dashStaffHmlWrap" class="hml-grid">Loading...</div>
       </div>
 
       <div id="staffDayMatrixCard" class="card">
-        <div class="header-row">
-          <h3 id="staffMatrixTitle">Production &amp; Rejection by Staff (Day 1 – Day 30)</h3>
-          <button type="button" id="printMatrixBtn" class="btn-sec-print">Print Staff Matrix</button>
-        </div>
+        <div class="header-row"><h3 id="staffMatrixTitle">Production &amp; Rejection by Staff</h3><button type="button" id="printMatrixBtn" class="btn-sec-print">Print Staff Matrix</button></div>
         <div class="table-wrap" id="staffDayMatrixWrap">Loading...</div>
       </div>
 
       <div id="modelRowsCard" class="card">
-        <div class="header-row">
-          <h3>Model-wise Production Log (Date -&gt; Day -&gt; Name -&gt; Model -&gt; Qty -&gt; Reject -&gt; Total Qty)</h3>
-          <button type="button" id="printModelLogBtn" class="btn-sec-print">Print Model Log</button>
-        </div>
+        <div class="header-row"><h3>Model-wise Production Log</h3><button type="button" id="printModelLogBtn" class="btn-sec-print">Print Model Log</button></div>
         <div class="table-wrap" id="modelRowsWrap">Loading...</div>
       </div>
     </div>
 
-    <!-- VIEW 2: PRODUCTION ONLY -->
+    <!-- VIEW 2: PRODUCTION -->
     <div id="viewProduction" class="hidden">
       <div id="productionOnlyCard" class="card">
-        <div class="header-row">
-          <h3>Production Details (Date -&gt; Day -&gt; Name -&gt; Model -&gt; Qty -&gt; Reject -&gt; Total Qty)</h3>
-          <button type="button" id="printProdBtn" class="btn-sec-print">Print Production</button>
-        </div>
-
-        <div class="no-print" style="margin-bottom:8px;">
-          <label for="targetOptional">Optional Target Qty (Leave blank if not needed)</label>
-          <input type="number" id="targetOptional" min="1" placeholder="Optional target (e.g. 5000)" style="max-width:260px;" />
-        </div>
-
+        <div class="header-row"><h3>Production Details</h3><button type="button" id="printProdBtn" class="btn-sec-print">Print Production</button></div>
+        <div style="margin-bottom:8px;"><label for="targetOptional">Optional Target Qty</label><input type="number" id="targetOptional" min="1" style="max-width:260px;" /></div>
         <div id="targetInfoBox" class="status-msg" style="margin-bottom:8px;"></div>
         <div class="table-wrap" id="productionTableWrap">Loading...</div>
       </div>
     </div>
 
-    <!-- VIEW 3: CHART ONLY -->
+    <!-- VIEW 3: CHART -->
     <div id="viewChart" class="hidden">
       <div id="chartOnlyCard" class="card">
-        <div class="header-row">
-          <h3>Chart View — Staff Category, Growth, Target &amp; Model High/Medium/Low</h3>
-          <button type="button" id="printChartBtn" class="btn-sec-print">Print Chart</button>
-        </div>
-
-        <div class="no-print" style="margin-bottom:10px;">
-          <label for="chartTargetInput">Optional Target Qty for Growth &amp; Target Progress</label>
-          <input type="number" id="chartTargetInput" min="1" placeholder="Optional target (e.g. 10000)" style="max-width:260px;" />
-        </div>
-
-        <div class="sec-label">Model Category (High / Medium / Low)</div>
+        <div class="header-row"><h3>Chart View</h3><button type="button" id="printChartBtn" class="btn-sec-print">Print Chart</button></div>
+        <div style="margin-bottom:10px;"><label for="chartTargetInput">Optional Target Qty</label><input type="number" id="chartTargetInput" min="1" style="max-width:260px;" /></div>
+        <div class="sec-label">Model Category</div>
         <div id="chartModelHmlWrap" class="hml-grid"></div>
-
-        <div class="sec-label">Staff Category (High / Medium / Low)</div>
+        <div class="sec-label">Staff Category</div>
         <div id="chartStaffHmlWrap" class="hml-grid"></div>
-
         <div class="charts-grid">
-          <div class="chart-box">
-            <h4>Employee Growth &amp; Target Progress</h4>
-            <div id="empGrowthTargetWrap">Loading...</div>
-          </div>
-
-          <div class="chart-box">
-            <h4>Model Share (Round Chart)</h4>
-            <div id="roundChartWrap">Loading...</div>
-          </div>
-
-          <div class="chart-box">
-            <h4>Step-by-Step Production Growth</h4>
-            <div id="stepChartWrap">Loading...</div>
-          </div>
-
-          <div class="chart-box">
-            <h4>Model &amp; Staff Qty Summary</h4>
-            <div id="modelBarChartWrap">Loading...</div>
-          </div>
+          <div class="chart-box"><h4>Employee Growth &amp; Target</h4><div id="empGrowthTargetWrap">Loading...</div></div>
+          <div class="chart-box"><h4>Model Share</h4><div id="roundChartWrap">Loading...</div></div>
+          <div class="chart-box"><h4>Step-by-Step Growth</h4><div id="stepChartWrap">Loading...</div></div>
+          <div class="chart-box"><h4>Model Summary</h4><div id="modelBarChartWrap">Loading...</div></div>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- Hidden Holder Used Only During Direct Section Print -->
-  <div id="directSecPrintHolder"></div>
-
-  <!-- Edit Modal -->
   <div id="editModal" class="modal-backdrop hidden">
     <div class="modal-card">
-      <div class="header-row">
-        <h3>Edit Production Record</h3>
-        <button type="button" id="closeModalBtn" class="btn-cancel" style="padding:5px 10px;">✕</button>
-      </div>
+      <div class="header-row"><h3>Edit Production Record</h3><button type="button" id="closeModalBtn" class="btn-cancel" style="padding:5px 10px;">✕</button></div>
       <form id="editForm">
         <div class="modal-grid">
-          <div>
-            <label for="editDate">Entry Date</label>
-            <input type="date" id="editDate" required />
-          </div>
-          <div>
-            <label for="editWorker">Worker Name</label>
-            <input type="text" id="editWorker" required />
-          </div>
-          <div>
-            <label for="editEnteredBy">Entered By</label>
-            <input type="text" id="editEnteredBy" />
-          </div>
+          <div><label for="editDate">Entry Date</label><input type="date" id="editDate" required /></div>
+          <div><label for="editWorker">Worker Name</label><input type="text" id="editWorker" required /></div>
+          <div><label for="editEnteredBy">Entered By</label><input type="text" id="editEnteredBy" /></div>
         </div>
-
         <div class="sec-label">Models in this Entry</div>
         <div id="editItemsContainer"></div>
-        <button type="button" id="addEditItemBtn" class="btn-small-add">+ Add Model Row</button>
-
+        <button type="button" id="addEditItemBtn" class="btn-save" style="margin-top:8px;">+ Add Model Row</button>
         <div class="modal-actions">
           <button type="button" id="cancelEditBtn" class="btn-cancel">Cancel</button>
-          <button type="submit" id="saveEditBtn" class="btn-save">Save Changes</button>
+          <button type="submit" class="btn-save">Save Changes</button>
         </div>
       </form>
     </div>
@@ -1058,16 +463,24 @@
   <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-app.js";
     import {
+      getAuth,
+      signInWithEmailAndPassword,
+      GoogleAuthProvider,
+      signInWithPopup,
+      onAuthStateChanged,
+      signOut
+    } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-auth.js";
+    import {
       getFirestore,
       collection,
-      addDoc,
+      doc,
+      setDoc,
+      updateDoc,
+      deleteDoc,
       onSnapshot,
       query,
       orderBy,
-      serverTimestamp,
-      doc,
-      updateDoc,
-      deleteDoc
+      serverTimestamp
     } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore.js";
 
     const firebaseConfig = {
@@ -1080,29 +493,37 @@
       measurementId: "G-577J79FX1V"
     };
 
+    const OWNER_EMAILS = ["karthka04@gmail.com", "karthickuppan@gmail.com"];
+    const defaultStaffPins = [
+      { name: "Geetha", pin: "01", active: true },
+      { name: "Latha", pin: "02", active: true },
+      { name: "Bhavani", pin: "03", active: true },
+      { name: "Surekha", pin: "04", active: true },
+      { name: "Lalitha", pin: "05", active: true }
+    ];
+    const donutColors = ["#1e3a8a", "#2563eb", "#d97706", "#dc2626", "#7c3aed", "#0f766e", "#475569"];
+
     const app = initializeApp(firebaseConfig);
+    const auth = getAuth(app);
     const db = getFirestore(app);
     const prodCol = collection(db, "production");
     const empCol = collection(db, "employees");
 
-    const defaultEmployees = ["Geetha", "Bhavani", "Latha", "Surekha", "Lalitha"];
-    const donutColors = ["#1e3a8a", "#2563eb", "#d97706", "#dc2626", "#7c3aed", "#0f766e", "#475569"];
-    const SOUND_PREF_KEY = "klp_owner_alarm_enabled";
-
     let allRecords = [];
-    let firestoreEmployees = [];
+    let staffProfiles = [];
     let editingDocId = null;
-
-    // Safe notification & alarm tracking state
     let isInitialProdSnapshot = true;
     const notifiedRecordIds = new Set();
     let alarmEnabled = true;
-    try {
-      const savedPref = localStorage.getItem(SOUND_PREF_KEY);
-      if (savedPref === "false") alarmEnabled = false;
-    } catch (_) {}
     let audioCtx = null;
+    let unsubEmp = null;
+    let unsubProd = null;
 
+    const loginOverlay = document.getElementById("loginOverlay");
+    const loginForm = document.getElementById("loginForm");
+    const loginErrorMsg = document.getElementById("loginErrorMsg");
+    const googleLoginBtn = document.getElementById("googleLoginBtn");
+    const logoutBtn = document.getElementById("logoutBtn");
     const liveClockPill = document.getElementById("liveClockPill");
     const liveBannerBadge = document.getElementById("liveBannerBadge");
     const diagBox = document.getElementById("diagBox");
@@ -1112,8 +533,12 @@
     const dateFilter = document.getElementById("dateFilter");
     const fromDateInput = document.getElementById("fromDate");
     const toDateInput = document.getElementById("toDate");
-    const resetBtn = document.getElementById("resetBtn");
-    const liveUpdateBtn = document.getElementById("liveUpdateBtn");
+    const toggleAddStaffBtn = document.getElementById("toggleAddStaffBtn");
+    const addStaffBox = document.getElementById("addStaffBox");
+    const newStaffInput = document.getElementById("newStaffInput");
+    const newStaffPinInput = document.getElementById("newStaffPinInput");
+    const saveStaffBtn = document.getElementById("saveStaffBtn");
+    const staffAccessList = document.getElementById("staffAccessList");
     const alertSoundBtn = document.getElementById("alertSoundBtn");
     const testAlertBtn = document.getElementById("testAlertBtn");
     const liveAlertBanner = document.getElementById("liveAlertBanner");
@@ -1121,289 +546,172 @@
     const liveAlertSub = document.getElementById("liveAlertSub");
     const dismissAlertBtn = document.getElementById("dismissAlertBtn");
 
-    const toggleAddStaffBtn = document.getElementById("toggleAddStaffBtn");
-    const addStaffBox = document.getElementById("addStaffBox");
-    const newStaffInput = document.getElementById("newStaffInput");
-    const saveStaffBtn = document.getElementById("saveStaffBtn");
-
-    function updateAlarmButtonUI() {
-      if (alarmEnabled) {
-        alertSoundBtn.textContent = "🔔 Alarm: ON";
-        alertSoundBtn.classList.remove("muted");
-      } else {
-        alertSoundBtn.textContent = "🔕 Alarm: OFF";
-        alertSoundBtn.classList.add("muted");
-      }
+    function slugId(name) {
+      return String(name || "").trim().toLowerCase().replace(/[^a-z0-9]+/g, "_") || "staff";
     }
-    updateAlarmButtonUI();
-
-    function unlockAudioContext() {
-      try {
-        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
-        if (!AudioContextClass) return null;
-        if (!audioCtx) {
-          audioCtx = new AudioContextClass();
-        }
-        if (audioCtx.state === "suspended") {
-          audioCtx.resume().catch(() => {});
-        }
-        return audioCtx;
-      } catch (_) {
-        return null;
-      }
-    }
-
-    // Unlock audio on first user interaction anywhere in the document
-    ["click", "touchstart", "keydown"].forEach((evtName) => {
-      document.addEventListener(evtName, () => {
-        unlockAudioContext();
-      }, { passive: true });
-    });
-
-    function playAlertTone() {
-      if (!alarmEnabled) return;
-      try {
-        const ctx = unlockAudioContext();
-        if (!ctx) return;
-        const startAt = ctx.currentTime + 0.02;
-        const notes = [
-          { freq: 880, offset: 0, dur: 0.16 },
-          { freq: 1174.66, offset: 0.2, dur: 0.16 },
-          { freq: 880, offset: 0.4, dur: 0.22 }
-        ];
-        notes.forEach((n) => {
-          const osc = ctx.createOscillator();
-          const gain = ctx.createGain();
-          osc.type = "triangle";
-          osc.frequency.setValueAtTime(n.freq, startAt + n.offset);
-
-          gain.gain.setValueAtTime(0.0001, startAt + n.offset);
-          gain.gain.exponentialRampToValueAtTime(0.22, startAt + n.offset + 0.03);
-          gain.gain.exponentialRampToValueAtTime(0.0001, startAt + n.offset + n.dur);
-
-          osc.connect(gain);
-          gain.connect(ctx.destination);
-
-          osc.start(startAt + n.offset);
-          osc.stop(startAt + n.offset + n.dur + 0.02);
-        });
-      } catch (_) {
-        // Ignore audio errors safely so UI is never interrupted
-      }
-    }
-
-    function showSystemNotification(title, body) {
-      try {
-        if (!("Notification" in window)) return;
-        if (Notification.permission === "granted") {
-          new Notification(title, {
-            body,
-            tag: "klp-new-entry",
-            renotify: true
-          });
-        }
-      } catch (_) {}
-    }
-
-    function triggerNewEntryAlert(record) {
-      if (!record || notifiedRecordIds.has(record.id)) return;
-      notifiedRecordIds.add(record.id);
-
-      const workerLabel = record.worker || "Staff";
-      const modelsSummary = record.items.length
-        ? record.items.map((i) => `${i.model} (${i.qty}/${i.reject})`).join(", ")
-        : `Qty: ${record.totalQty}, Rej: ${record.totalReject}`;
-
-      liveAlertText.firstChild.textContent = `🔔 New Entry: ${workerLabel} — Total ${record.totalQty} pcs (Reject: ${record.totalReject})`;
-      liveAlertSub.textContent = `Date: ${formatDisplayDate(record.dateStr)} | Models: ${modelsSummary} | Click to view`;
-      liveAlertBanner.classList.remove("hidden");
-
-      playAlertTone();
-      showSystemNotification(
-        `KLP New Entry: ${workerLabel}`,
-        `Qty: ${record.totalQty}, Reject: ${record.totalReject} (${modelsSummary})`
-      );
-    }
-
-    alertSoundBtn.addEventListener("click", async () => {
-      alarmEnabled = !alarmEnabled;
-      try {
-        localStorage.setItem(SOUND_PREF_KEY, String(alarmEnabled));
-      } catch (_) {}
-      updateAlarmButtonUI();
-
-      if (alarmEnabled) {
-        unlockAudioContext();
-        try {
-          if ("Notification" in window && Notification.permission === "default") {
-            await Notification.requestPermission();
-          }
-        } catch (_) {}
-        playAlertTone();
-      }
-    });
-
-    testAlertBtn.addEventListener("click", async () => {
-      unlockAudioContext();
-      try {
-        if ("Notification" in window && Notification.permission === "default") {
-          await Notification.requestPermission();
-        }
-      } catch (_) {}
-      liveAlertText.firstChild.textContent = "🔔 Test Alarm: Sample Staff Entry — Total 50 pcs (Reject: 2)";
-      liveAlertSub.textContent = "Alarm sound & banner check successful";
-      liveAlertBanner.classList.remove("hidden");
-      playAlertTone();
-      showSystemNotification("KLP Alarm Test", "Notification & alarm system is working.");
-    });
-
-    dismissAlertBtn.addEventListener("click", () => {
-      liveAlertBanner.classList.add("hidden");
-    });
-
-    liveAlertText.addEventListener("click", () => {
-      liveAlertBanner.classList.add("hidden");
-      const prodTab = document.querySelector('.nav-tab[data-view="production"]');
-      if (prodTab) prodTab.click();
-    });
-
-    function updateLiveClock() {
-      const now = new Date();
-      const yyyy = now.getFullYear();
-      const mm = String(now.getMonth() + 1).padStart(2, "0");
-      const dd = String(now.getDate()).padStart(2, "0");
-      let hours = now.getHours();
-      const minutes = String(now.getMinutes()).padStart(2, "0");
-      const seconds = String(now.getSeconds()).padStart(2, "0");
-      const ampm = hours >= 12 ? "pm" : "am";
-      hours = hours % 12;
-      hours = hours ? hours : 12;
-      const hh = String(hours).padStart(2, "0");
-      liveClockPill.textContent = `📅 ${yyyy}-${mm}-${dd} | 🕒 ${hh}:${minutes}:${seconds} ${ampm}`;
-    }
-    updateLiveClock();
-    setInterval(updateLiveClock, 1000);
-
     function escapeHtml(str) {
-      return String(str ?? "")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;");
+      return String(str ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
     }
-
-    function normalizeRecordItems(data) {
-      if (Array.isArray(data.items) && data.items.length > 0) {
-        return data.items.map((it) => ({
-          model: String(it.model || "Unknown").trim(),
-          qty: Number(it.qty) || 0,
-          reject: Number(it.reject) || 0
-        }));
-      }
-      if (data.model || data.qty !== undefined || data.reject !== undefined) {
-        return [{
-          model: String(data.model || "Unknown").trim(),
-          qty: Number(data.qty) || 0,
-          reject: Number(data.reject) || 0
-        }];
-      }
-      return [];
-    }
-
-    function getTodayDateStr() {
-      const now = new Date();
-      const yyyy = now.getFullYear();
-      const mm = String(now.getMonth() + 1).padStart(2, "0");
-      const dd = String(now.getDate()).padStart(2, "0");
-      return `${yyyy}-${mm}-${dd}`;
-    }
-
-    function getRecordDateStr(data) {
-      if (data.entryDate && /^\d{4}-\d{2}-\d{2}$/.test(data.entryDate)) {
-        return data.entryDate;
-      }
-      if (data.createdAt && typeof data.createdAt.toDate === "function") {
-        const d = data.createdAt.toDate();
-        const yyyy = d.getFullYear();
-        const mm = String(d.getMonth() + 1).padStart(2, "0");
-        const dd = String(d.getDate()).padStart(2, "0");
-        return `${yyyy}-${mm}-${dd}`;
-      }
-      return "";
-    }
-
-    function formatDisplayDate(dateStr) {
-      if (!dateStr) return "-";
-      const parts = dateStr.split("-");
-      if (parts.length === 3) {
-        return `${parts[2]}/${parts[1]}/${parts[0]}`;
-      }
-      return dateStr;
-    }
-
-    function getDayName(dateStr) {
-      if (!dateStr || !/^\d{4}-\d{2}-\d{2}$/.test(dateStr)) return "-";
-      const d = new Date(`${dateStr}T00:00:00`);
-      if (isNaN(d.getTime())) return "-";
-      return d.toLocaleDateString("en-IN", { weekday: "short" });
-    }
-
     function setDiag(text, type = "ok") {
       diagBox.className = "diag-box " + (type === "ok" ? "diag-ok" : type === "err" ? "diag-err" : "");
       diagBox.textContent = text;
     }
+    function updateClock() {
+      const now = new Date();
+      let h = now.getHours();
+      const ampm = h >= 12 ? "pm" : "am";
+      h = h % 12 || 12;
+      liveClockPill.textContent = `📅 ${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,"0")}-${String(now.getDate()).padStart(2,"0")} | 🕒 ${String(h).padStart(2,"0")}:${String(now.getMinutes()).padStart(2,"0")}:${String(now.getSeconds()).padStart(2,"0")} ${ampm}`;
+    }
+    updateClock();
+    setInterval(updateClock, 1000);
 
-    function getAllStaffNames() {
-      const recordWorkers = allRecords.map((r) => r.worker).filter(Boolean);
-      return Array.from(new Set([...defaultEmployees, ...firestoreEmployees, ...recordWorkers]));
+    function unlockAudio() {
+      try {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return null;
+        if (!audioCtx) audioCtx = new AC();
+        if (audioCtx.state === "suspended") audioCtx.resume().catch(() => {});
+        return audioCtx;
+      } catch (_) { return null; }
+    }
+    function playTone() {
+      if (!alarmEnabled) return;
+      const ctx = unlockAudio();
+      if (!ctx) return;
+      const t = ctx.currentTime + 0.02;
+      [880, 1174.66, 880].forEach((freq, i) => {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = "triangle";
+        osc.frequency.setValueAtTime(freq, t + i * 0.2);
+        gain.gain.setValueAtTime(0.0001, t + i * 0.2);
+        gain.gain.exponentialRampToValueAtTime(0.2, t + i * 0.2 + 0.03);
+        gain.gain.exponentialRampToValueAtTime(0.0001, t + i * 0.2 + 0.18);
+        osc.connect(gain); gain.connect(ctx.destination);
+        osc.start(t + i * 0.2); osc.stop(t + i * 0.2 + 0.2);
+      });
     }
 
-    function renderStaffFilterOptions(selectedName = "") {
-      const merged = getAllStaffNames();
-      const current = selectedName || staffFilter.value;
+    alertSoundBtn.addEventListener("click", () => {
+      alarmEnabled = !alarmEnabled;
+      alertSoundBtn.textContent = alarmEnabled ? "🔔 Alarm: ON" : "🔕 Alarm: OFF";
+      alertSoundBtn.classList.toggle("muted", !alarmEnabled);
+      if (alarmEnabled) playTone();
+    });
+    testAlertBtn.addEventListener("click", () => {
+      liveAlertText.firstChild.textContent = "🔔 Test Alarm: Sample Entry";
+      liveAlertSub.textContent = "Alarm check OK";
+      liveAlertBanner.classList.remove("hidden");
+      playTone();
+    });
+    dismissAlertBtn.addEventListener("click", () => liveAlertBanner.classList.add("hidden"));
+
+    function normalizeRecordItems(data) {
+      if (Array.isArray(data.items) && data.items.length > 0) {
+        return data.items.map((it) => ({ model: String(it.model || "Unknown").trim(), qty: Number(it.qty) || 0, reject: Number(it.reject) || 0 }));
+      }
+      if (data.model || data.qty !== undefined || data.reject !== undefined) {
+        return [{ model: String(data.model || "Unknown").trim(), qty: Number(data.qty) || 0, reject: Number(data.reject) || 0 }];
+      }
+      return [];
+    }
+    function getRecordDateStr(data) {
+      if (data.entryDate && /^\d{4}-\d{2}-\d{2}$/.test(data.entryDate)) return data.entryDate;
+      if (data.createdAt?.toDate) {
+        const d = data.createdAt.toDate();
+        return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+      }
+      return "";
+    }
+    function formatDisplayDate(d) {
+      if (!d) return "-";
+      const p = d.split("-");
+      return p.length === 3 ? `${p[2]}/${p[1]}/${p[0]}` : d;
+    }
+    function getDayName(d) {
+      if (!d || !/^\d{4}-\d{2}-\d{2}$/.test(d)) return "-";
+      return new Date(`${d}T00:00:00`).toLocaleDateString("en-IN", { weekday: "short" });
+    }
+    function getTodayDateStr() {
+      const n = new Date();
+      return `${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,"0")}-${String(n.getDate()).padStart(2,"0")}`;
+    }
+
+    function getMergedStaffProfiles() {
+      const map = new Map();
+      defaultStaffPins.forEach((s) => map.set(slugId(s.name), { ...s, id: slugId(s.name) }));
+      staffProfiles.forEach((s) => {
+        const key = slugId(s.name || s.id);
+        map.set(key, { id: s.id || key, name: s.name || key, pin: String(s.pin ?? ""), active: s.active !== false });
+      });
+      allRecords.forEach((r) => {
+        if (!r.worker) return;
+        const key = slugId(r.worker);
+        if (!map.has(key)) map.set(key, { id: key, name: r.worker, pin: "", active: true });
+      });
+      return Array.from(map.values());
+    }
+
+    function renderStaffFilterOptions() {
+      const cur = staffFilter.value;
       staffFilter.innerHTML = `<option value="">All Staff</option>`;
-      merged.forEach((name) => {
+      getMergedStaffProfiles().forEach((s) => {
         const opt = document.createElement("option");
-        opt.value = name;
-        opt.textContent = name;
-        if (name === current) opt.selected = true;
+        opt.value = s.name;
+        opt.textContent = s.active === false ? `${s.name} (Locked)` : s.name;
+        if (s.name === cur) opt.selected = true;
         staffFilter.appendChild(opt);
+      });
+    }
+
+    function renderStaffAccessList() {
+      const list = getMergedStaffProfiles();
+      staffAccessList.innerHTML = list.map((s) => `
+        <div class="staff-access-item ${s.active === false ? "locked" : ""}">
+          <div>
+            <b>${escapeHtml(s.name)}</b><br/>
+            <span style="color:#475569;">PIN: <b>${escapeHtml(s.pin || "-")}</b> | ${s.active === false ? "🔒 Locked" : "✅ Active"}</span>
+          </div>
+          <div style="display:flex;gap:4px;">
+            <button type="button" class="${s.active === false ? "btn-unlock" : "btn-lock"}" data-toggle-id="${escapeHtml(s.id)}" data-name="${escapeHtml(s.name)}" data-pin="${escapeHtml(s.pin)}" data-active="${s.active === false ? "false" : "true"}">
+              ${s.active === false ? "Unlock" : "Lock"}
+            </button>
+          </div>
+        </div>
+      `).join("");
+
+      staffAccessList.querySelectorAll("[data-toggle-id]").forEach((btn) => {
+        btn.addEventListener("click", async () => {
+          const id = btn.dataset.toggleId;
+          const name = btn.dataset.name;
+          const pin = btn.dataset.pin;
+          const nextActive = btn.dataset.active === "false";
+          await setDoc(doc(empCol, id), { name, pin, active: nextActive, updatedAt: serverTimestamp() }, { merge: true });
+        });
       });
     }
 
     toggleAddStaffBtn.addEventListener("click", () => {
       addStaffBox.classList.toggle("hidden");
-      if (!addStaffBox.classList.contains("hidden")) {
-        newStaffInput.focus();
-      }
+      if (!addStaffBox.classList.contains("hidden")) newStaffInput.focus();
     });
 
     saveStaffBtn.addEventListener("click", async () => {
       const name = newStaffInput.value.trim();
-      if (!name) return;
-      saveStaffBtn.disabled = true;
-      saveStaffBtn.textContent = "...";
-      try {
-        await Promise.race([
-          addDoc(empCol, { name, createdAt: serverTimestamp() }),
-          new Promise((resolve) => setTimeout(resolve, 2500))
-        ]);
-        if (!firestoreEmployees.includes(name)) {
-          firestoreEmployees.push(name);
-        }
-        newStaffInput.value = "";
-        addStaffBox.classList.add("hidden");
-        renderStaffFilterOptions(name);
-        renderAll();
-        statusMsg.style.color = "#15803d";
-        statusMsg.textContent = `Staff "${name}" added!`;
-      } catch (err) {
+      const pin = newStaffPinInput.value.trim();
+      if (!name || !pin) {
         statusMsg.style.color = "#dc2626";
-        statusMsg.textContent = "Failed to add staff: " + err.message;
-      } finally {
-        saveStaffBtn.disabled = false;
-        saveStaffBtn.textContent = "Save";
+        statusMsg.textContent = "Please enter both Staff Name and PIN.";
+        return;
       }
+      const id = slugId(name);
+      await setDoc(doc(empCol, id), { name, pin, active: true, updatedAt: serverTimestamp() }, { merge: true });
+      newStaffInput.value = "";
+      newStaffPinInput.value = "";
+      addStaffBox.classList.add("hidden");
+      statusMsg.style.color = "#15803d";
+      statusMsg.textContent = `Saved ${name} (PIN: ${pin}, Active).`;
     });
 
     function getFilteredRecords() {
@@ -1412,18 +720,12 @@
       const singleDateVal = dateFilter.value;
       const fromVal = fromDateInput.value;
       const toVal = toDateInput.value;
-
       let cutoffStr = "";
       if (periodVal !== "all") {
-        const days = Number(periodVal);
         const dt = new Date();
-        dt.setDate(dt.getDate() - (days - 1));
-        const yyyy = dt.getFullYear();
-        const mm = String(dt.getMonth() + 1).padStart(2, "0");
-        const dd = String(dt.getDate()).padStart(2, "0");
-        cutoffStr = `${yyyy}-${mm}-${dd}`;
+        dt.setDate(dt.getDate() - (Number(periodVal) - 1));
+        cutoffStr = `${dt.getFullYear()}-${String(dt.getMonth()+1).padStart(2,"0")}-${String(dt.getDate()).padStart(2,"0")}`;
       }
-
       return allRecords.filter((rec) => {
         if (staffVal && rec.worker !== staffVal) return false;
         if (singleDateVal && rec.dateStr !== singleDateVal) return false;
@@ -1434,58 +736,24 @@
       });
     }
 
-    function buildHmlCards(entriesList, unitLabel) {
-      if (!entriesList.length) {
-        return `
-          <div class="hml-card high"><div class="hml-tag">HIGH</div><div class="hml-name">-</div><div class="hml-meta">0 ${unitLabel}</div></div>
-          <div class="hml-card med"><div class="hml-tag">MEDIUM</div><div class="hml-name">-</div><div class="hml-meta">0 ${unitLabel}</div></div>
-          <div class="hml-card low"><div class="hml-tag">LOW</div><div class="hml-name">-</div><div class="hml-meta">0 ${unitLabel}</div></div>
-        `;
-      }
-
-      const sorted = [...entriesList].sort((a, b) => b.qty - a.qty);
-      const high = sorted[0];
-      const low = sorted[sorted.length - 1];
-      const med = sorted[Math.floor((sorted.length - 1) / 2)];
-
+    function buildHmlCards(list, unit) {
+      if (!list.length) return `<div class="hml-card high"><div class="hml-tag">HIGH</div><div class="hml-name">-</div><div class="hml-meta">0 ${unit}</div></div><div class="hml-card med"><div class="hml-tag">MEDIUM</div><div class="hml-name">-</div><div class="hml-meta">0 ${unit}</div></div><div class="hml-card low"><div class="hml-tag">LOW</div><div class="hml-name">-</div><div class="hml-meta">0 ${unit}</div></div>`;
+      const sorted = [...list].sort((a, b) => b.qty - a.qty);
+      const high = sorted[0], low = sorted[sorted.length - 1], med = sorted[Math.floor((sorted.length - 1) / 2)];
       return `
-        <div class="hml-card high">
-          <div class="hml-tag">HIGH (Top)</div>
-          <div class="hml-name">${escapeHtml(high.name)}</div>
-          <div class="hml-meta">Qty: <b>${high.qty}</b> | Reject: ${high.reject} ${unitLabel}</div>
-        </div>
-        <div class="hml-card med">
-          <div class="hml-tag">MEDIUM</div>
-          <div class="hml-name">${escapeHtml(med.name)}</div>
-          <div class="hml-meta">Qty: <b>${med.qty}</b> | Reject: ${med.reject} ${unitLabel}</div>
-        </div>
-        <div class="hml-card low">
-          <div class="hml-tag">LOW</div>
-          <div class="hml-name">${escapeHtml(low.name)}</div>
-          <div class="hml-meta">Qty: <b>${low.qty}</b> | Reject: ${low.reject} ${unitLabel}</div>
-        </div>
+        <div class="hml-card high"><div class="hml-tag">HIGH</div><div class="hml-name">${escapeHtml(high.name)}</div><div class="hml-meta">Qty: <b>${high.qty}</b> | Rej: ${high.reject} ${unit}</div></div>
+        <div class="hml-card med"><div class="hml-tag">MEDIUM</div><div class="hml-name">${escapeHtml(med.name)}</div><div class="hml-meta">Qty: <b>${med.qty}</b> | Rej: ${med.reject} ${unit}</div></div>
+        <div class="hml-card low"><div class="hml-tag">LOW</div><div class="hml-name">${escapeHtml(low.name)}</div><div class="hml-meta">Qty: <b>${low.qty}</b> | Rej: ${low.reject} ${unit}</div></div>
       `;
     }
 
     function getFlatModelRows(filtered) {
       const rows = [];
-      filtered.forEach((rec) => {
-        rec.items.forEach((it) => {
-          const qty = Number(it.qty) || 0;
-          const reject = Number(it.reject) || 0;
-          rows.push({
-            id: rec.id,
-            dateStr: rec.dateStr,
-            dayName: getDayName(rec.dateStr),
-            enteredBy: rec.enteredBy,
-            worker: rec.worker || "-",
-            model: it.model || "-",
-            qty,
-            reject,
-            totalQty: qty + reject
-          });
-        });
-      });
+      filtered.forEach((rec) => rec.items.forEach((it) => rows.push({
+        id: rec.id, dateStr: rec.dateStr, dayName: getDayName(rec.dateStr),
+        enteredBy: rec.enteredBy, worker: rec.worker || "-", model: it.model || "-",
+        qty: Number(it.qty) || 0, reject: Number(it.reject) || 0, totalQty: (Number(it.qty) || 0) + (Number(it.reject) || 0)
+      })));
       return rows;
     }
 
@@ -1495,399 +763,93 @@
       const todayStr = getTodayDateStr();
       const staffVal = staffFilter.value.trim();
 
-      let totalQty = 0;
-      let totalReject = 0;
-      const totalModelEntries = flatRows.length;
-
-      let todayProdQty = 0;
-      let todayRejQty = 0;
-
-      const modelMap = {};
-      const staffMap = {};
-      const dateSet = new Set();
-      const staffDayQtyMap = {};
+      let totalQty = 0, totalReject = 0, todayProd = 0, todayRej = 0;
+      const modelMap = {}, staffMap = {}, dateSet = new Set(), staffDayMap = {};
 
       allRecords.forEach((rec) => {
         if (rec.dateStr === todayStr && (!staffVal || rec.worker === staffVal)) {
-          rec.items.forEach((it) => {
-            todayProdQty += Number(it.qty) || 0;
-            todayRejQty += Number(it.reject) || 0;
-          });
+          rec.items.forEach((it) => { todayProd += it.qty; todayRej += it.reject; });
         }
       });
 
       filtered.forEach((rec) => {
-        const wName = rec.worker || "-";
-        if (!staffMap[wName]) {
-          staffMap[wName] = { name: wName, qty: 0, reject: 0 };
-        }
-        staffMap[wName].qty += rec.totalQty;
-        staffMap[wName].reject += rec.totalReject;
-
+        const w = rec.worker || "-";
+        if (!staffMap[w]) staffMap[w] = { name: w, qty: 0, reject: 0 };
+        staffMap[w].qty += rec.totalQty; staffMap[w].reject += rec.totalReject;
         if (rec.dateStr) {
           dateSet.add(rec.dateStr);
-          if (!staffDayQtyMap[wName]) staffDayQtyMap[wName] = {};
-          staffDayQtyMap[wName][rec.dateStr] = (staffDayQtyMap[wName][rec.dateStr] || 0) + rec.totalQty;
+          if (!staffDayMap[w]) staffDayMap[w] = {};
+          staffDayMap[w][rec.dateStr] = (staffDayMap[w][rec.dateStr] || 0) + rec.totalQty;
         }
-
         rec.items.forEach((it) => {
-          totalQty += it.qty;
-          totalReject += it.reject;
-          if (!modelMap[it.model]) {
-            modelMap[it.model] = { name: it.model, qty: 0, reject: 0 };
-          }
-          modelMap[it.model].qty += it.qty;
-          modelMap[it.model].reject += it.reject;
+          totalQty += it.qty; totalReject += it.reject;
+          if (!modelMap[it.model]) modelMap[it.model] = { name: it.model, qty: 0, reject: 0 };
+          modelMap[it.model].qty += it.qty; modelMap[it.model].reject += it.reject;
         });
       });
 
-      const netQty = totalQty - totalReject;
-
-      document.getElementById("todayProdVal").textContent = todayProdQty;
-      document.getElementById("todayRejVal").textContent = todayRejQty;
+      document.getElementById("todayProdVal").textContent = todayProd;
+      document.getElementById("todayRejVal").textContent = todayRej;
       document.getElementById("overallProdVal").textContent = totalQty;
       document.getElementById("totalRejVal").textContent = totalReject;
-      document.getElementById("netProdVal").textContent = netQty;
-      document.getElementById("modelEntriesVal").textContent = totalModelEntries;
+      document.getElementById("netProdVal").textContent = totalQty - totalReject;
+      document.getElementById("modelEntriesVal").textContent = flatRows.length;
 
-      const modelList = Object.values(modelMap);
-      const staffList = Object.values(staffMap);
+      const mHtml = buildHmlCards(Object.values(modelMap), "pcs");
+      const sHtml = buildHmlCards(Object.values(staffMap), "pcs");
+      document.getElementById("dashModelHmlWrap").innerHTML = mHtml;
+      document.getElementById("dashStaffHmlWrap").innerHTML = sHtml;
+      document.getElementById("chartModelHmlWrap").innerHTML = mHtml;
+      document.getElementById("chartStaffHmlWrap").innerHTML = sHtml;
 
-      const hmlHtmlModels = buildHmlCards(modelList, "pcs");
-      const hmlHtmlStaff = buildHmlCards(staffList, "pcs");
-
-      document.getElementById("dashModelHmlWrap").innerHTML = hmlHtmlModels;
-      document.getElementById("dashStaffHmlWrap").innerHTML = hmlHtmlStaff;
-      document.getElementById("chartModelHmlWrap").innerHTML = hmlHtmlModels;
-      document.getElementById("chartStaffHmlWrap").innerHTML = hmlHtmlStaff;
-
-      const periodLabelMap = {
-        all: "All Days",
-        "7": "1 Week (7 Days)",
-        "14": "2 Weeks (14 Days)",
-        "21": "3 Weeks (21 Days)",
-        "30": "Day 1 – Day 30 (1 Month)",
-        "180": "6 Months",
-        "365": "1 Year"
-      };
-      document.getElementById("staffMatrixTitle").textContent =
-        `Production & Rejection by Staff (${periodLabelMap[periodSelect.value] || "Day 1 – Day 30"})`;
-
-      const sortedDates = Array.from(dateSet).sort((a, b) => a.localeCompare(b));
+      const sortedDates = Array.from(dateSet).sort();
       const matrixCols = periodSelect.value === "30" ? sortedDates.slice(-30) : sortedDates;
-      const matrixWrap = document.getElementById("staffDayMatrixWrap");
-
-      const activeStaffRows = staffFilter.value
-        ? [staffFilter.value]
-        : Array.from(new Set([...getAllStaffNames(), ...Object.keys(staffMap)]));
-
-      if (!matrixCols.length && !totalQty) {
-        matrixWrap.innerHTML = `<div style="padding:12px;">No records found for selected period.</div>`;
-      } else {
-        const dayHeaders = matrixCols.map((dStr, idx) =>
-          `<th>Day ${idx + 1}<div style="font-size:10px;font-weight:normal;">${escapeHtml(formatDisplayDate(dStr))}</div></th>`
-        ).join("");
-
-        const colTotals = new Array(matrixCols.length).fill(0);
-        let overallMatrixTotal = 0;
-
-        const bodyRows = activeStaffRows.map((sName) => {
-          let rowSum = 0;
-          const cells = matrixCols.map((dStr, cIdx) => {
-            const val = (staffDayQtyMap[sName] && staffDayQtyMap[sName][dStr]) || 0;
-            rowSum += val;
-            colTotals[cIdx] += val;
-            return `<td>${val.toFixed(1)}</td>`;
-          }).join("");
-
-          const displaySum = staffFilter.value === sName ? totalQty : (staffMap[sName]?.qty ?? rowSum);
-          overallMatrixTotal += displaySum;
-
-          return `
-            <tr>
-              <td><b>${escapeHtml(sName)}</b></td>
-              ${cells}
-              <td><b>${Number(displaySum).toFixed(1)}</b></td>
-            </tr>
-          `;
+      const activeStaff = staffVal ? [staffVal] : getMergedStaffProfiles().map((s) => s.name);
+      const colTotals = new Array(matrixCols.length).fill(0);
+      let matrixTotal = 0;
+      const matrixBody = activeStaff.map((sName) => {
+        let sum = 0;
+        const cells = matrixCols.map((dStr, i) => {
+          const v = (staffDayMap[sName]?.[dStr]) || 0;
+          sum += v; colTotals[i] += v;
+          return `<td>${v.toFixed(1)}</td>`;
         }).join("");
+        const disp = staffVal === sName ? totalQty : (staffMap[sName]?.qty ?? sum);
+        matrixTotal += disp;
+        return `<tr><td><b>${escapeHtml(sName)}</b></td>${cells}<td><b>${Number(disp).toFixed(1)}</b></td></tr>`;
+      }).join("");
+      document.getElementById("staffDayMatrixWrap").innerHTML = `<table><thead><tr><th>Staff</th>${matrixCols.map((d,i)=>`<th>Day ${i+1}</th>`).join("")}<th>Total</th></tr></thead><tbody>${matrixBody}<tr class="total-row"><td>Overall</td>${colTotals.map(t=>`<td>${t.toFixed(1)}</td>`).join("")}<td>${matrixTotal.toFixed(1)}</td></tr></tbody></table>`;
 
-        const overallDayCells = colTotals.map((t) => `<td>${t.toFixed(1)}</td>`).join("");
-
-        matrixWrap.innerHTML = `
-          <table>
-            <thead>
-              <tr>
-                <th>Staff</th>
-                ${dayHeaders}
-                <th>Total</th>
-              </tr>
-            </thead>
-            <tbody>
-              ${bodyRows}
-              <tr class="total-row">
-                <td>Overall</td>
-                ${overallDayCells}
-                <td>${overallMatrixTotal.toFixed(1)}</td>
-              </tr>
-            </tbody>
-          </table>
-        `;
-      }
-
-      const modelRowsWrap = document.getElementById("modelRowsWrap");
-      if (!flatRows.length) {
-        modelRowsWrap.innerHTML = `<div style="padding:12px;">No model entries found.</div>`;
-      } else {
-        let sumModelQty = 0;
-        let sumModelRej = 0;
-        let sumModelTot = 0;
-
-        const mBody = flatRows.map((r) => {
-          sumModelQty += r.qty;
-          sumModelRej += r.reject;
-          sumModelTot += r.totalQty;
-
-          return `
-            <tr>
-              <td>${escapeHtml(formatDisplayDate(r.dateStr))}</td>
-              <td><b>${escapeHtml(r.dayName)}</b></td>
-              <td><b>${escapeHtml(r.worker)}</b></td>
-              <td><b>${escapeHtml(r.model)}</b></td>
-              <td><b>${r.qty}</b></td>
-              <td style="color:#dc2626;"><b>${r.reject}</b></td>
-              <td><b>${r.totalQty}</b></td>
-            </tr>
-          `;
-        }).join("");
-
-        modelRowsWrap.innerHTML = `
-          <table>
-            <thead>
-              <tr>
-                <th>Date</th>
-                <th>Day</th>
-                <th>Name</th>
-                <th>Model</th>
-                <th>Qty</th>
-                <th>Reject</th>
-                <th>Total Qty</th>
-              </tr>
-            </thead>
-            <tbody>
-              ${mBody}
-              <tr class="total-row">
-                <td colspan="4">Grand Total (${flatRows.length} Model Rows)</td>
-                <td>${sumModelQty}</td>
-                <td style="color:#dc2626;">${sumModelRej}</td>
-                <td>${sumModelTot}</td>
-              </tr>
-            </tbody>
-          </table>
-        `;
-      }
+      document.getElementById("modelRowsWrap").innerHTML = flatRows.length ? `<table><thead><tr><th>Date</th><th>Day</th><th>Name</th><th>Model</th><th>Qty</th><th>Reject</th><th>Total</th></tr></thead><tbody>${flatRows.map(r=>`<tr><td>${escapeHtml(formatDisplayDate(r.dateStr))}</td><td>${escapeHtml(r.dayName)}</td><td><b>${escapeHtml(r.worker)}</b></td><td>${escapeHtml(r.model)}</td><td>${r.qty}</td><td style="color:#dc2626;">${r.reject}</td><td><b>${r.totalQty}</b></td></tr>`).join("")}</tbody></table>` : `<div style="padding:12px;">No records.</div>`;
 
       const prodWrap = document.getElementById("productionTableWrap");
-      const targetVal = Number(document.getElementById("targetOptional").value) || 0;
-      const targetInfoBox = document.getElementById("targetInfoBox");
+      prodWrap.innerHTML = flatRows.length ? `<table><thead><tr><th>Date</th><th>Day</th><th>Name</th><th>Model</th><th>Qty</th><th>Reject</th><th>Total</th><th>Actions</th></tr></thead><tbody>${flatRows.map(r=>`<tr><td>${escapeHtml(formatDisplayDate(r.dateStr))}</td><td>${escapeHtml(r.dayName)}</td><td><b>${escapeHtml(r.worker)}</b></td><td>${escapeHtml(r.model)}</td><td>${r.qty}</td><td style="color:#dc2626;">${r.reject}</td><td><b>${r.totalQty}</b></td><td><button type="button" class="btn-edit" data-id="${escapeHtml(r.id)}">Edit</button><button type="button" class="btn-del" data-id="${escapeHtml(r.id)}">Del</button></td></tr>`).join("")}</tbody></table>` : `<div style="padding:12px;">No records.</div>`;
+      prodWrap.querySelectorAll(".btn-edit").forEach((b) => b.addEventListener("click", () => openEditModal(b.dataset.id)));
+      prodWrap.querySelectorAll(".btn-del").forEach((b) => b.addEventListener("click", () => deleteRecord(b.dataset.id)));
 
-      if (targetVal > 0) {
-        const pct = Math.min(100, Math.round((totalQty / targetVal) * 100));
-        targetInfoBox.textContent = `Target: ${targetVal} | Achieved: ${totalQty} (${pct}%) | Remaining: ${Math.max(0, targetVal - totalQty)}`;
-      } else {
-        targetInfoBox.textContent = "";
-      }
-
-      if (!flatRows.length) {
-        prodWrap.innerHTML = `<div style="padding:12px;">No production records found.</div>`;
-      } else {
-        let pQty = 0;
-        let pRej = 0;
-        let pTot = 0;
-
-        const pRows = flatRows.map((r) => {
-          pQty += r.qty;
-          pRej += r.reject;
-          pTot += r.totalQty;
-
-          return `
-            <tr>
-              <td>${escapeHtml(formatDisplayDate(r.dateStr))}</td>
-              <td><b>${escapeHtml(r.dayName)}</b></td>
-              <td><b>${escapeHtml(r.worker)}</b></td>
-              <td><b>${escapeHtml(r.model)}</b></td>
-              <td><b>${r.qty}</b></td>
-              <td style="color:#dc2626;"><b>${r.reject}</b></td>
-              <td><b>${r.totalQty}</b></td>
-              <td>
-                <button type="button" class="btn-edit" data-id="${escapeHtml(r.id)}">Edit</button>
-                <button type="button" class="btn-del" data-id="${escapeHtml(r.id)}">Del</button>
-              </td>
-            </tr>
-          `;
-        }).join("");
-
-        prodWrap.innerHTML = `
-          <table>
-            <thead>
-              <tr>
-                <th>Date</th>
-                <th>Day</th>
-                <th>Name</th>
-                <th>Model</th>
-                <th>Qty</th>
-                <th>Reject</th>
-                <th>Total Qty</th>
-                <th>Actions</th>
-              </tr>
-            </thead>
-            <tbody>
-              ${pRows}
-              <tr class="total-row">
-                <td colspan="4">Grand Total (${flatRows.length} Model Rows)</td>
-                <td>${pQty}</td>
-                <td style="color:#dc2626;">${pRej}</td>
-                <td>${pTot}</td>
-                <td>-</td>
-              </tr>
-            </tbody>
-          </table>
-        `;
-
-        prodWrap.querySelectorAll(".btn-edit").forEach((btn) => {
-          btn.addEventListener("click", () => openEditModal(btn.dataset.id));
-        });
-        prodWrap.querySelectorAll(".btn-del").forEach((btn) => {
-          btn.addEventListener("click", () => deleteRecord(btn.dataset.id));
-        });
-      }
-
-      renderCharts(filtered, staffList, modelList, totalQty);
-      statusMsg.style.color = "#0f172a";
-      statusMsg.textContent = `Showing ${flatRows.length} model rows (${filtered.length} entries) | Total in Firestore: ${allRecords.length}`;
+      renderCharts(filtered, Object.values(staffMap), Object.values(modelMap), totalQty);
     }
 
     function renderCharts(filtered, staffList, modelList, totalQty) {
-      const chartTarget = Number(document.getElementById("chartTargetInput").value) || 0;
-      const maxStaffQty = Math.max(1, ...staffList.map((s) => s.qty), chartTarget);
-
-      const empWrap = document.getElementById("empGrowthTargetWrap");
-      if (!staffList.length) {
-        empWrap.innerHTML = "No employee data.";
-      } else {
-        empWrap.innerHTML = staffList
-          .sort((a, b) => b.qty - a.qty)
-          .map((s) => {
-            const pct = Math.min(100, Math.round((s.qty / maxStaffQty) * 100));
-            const targetNote = chartTarget > 0 ? ` (${Math.round((s.qty / chartTarget) * 100)}% of target)` : "";
-            return `
-              <div class="growth-row">
-                <div class="growth-top">
-                  <span>${escapeHtml(s.name)}</span>
-                  <span>${s.qty} pcs${targetNote}</span>
-                </div>
-                <div class="bar-bg"><div class="bar-fill" style="width:${pct}%;"></div></div>
-              </div>
-            `;
-          }).join("");
-      }
-
-      const roundWrap = document.getElementById("roundChartWrap");
-      if (!modelList.length || totalQty <= 0) {
-        roundWrap.innerHTML = "No model share data.";
-      } else {
-        let acc = 0;
-        const segments = [];
-        const legendHtml = modelList
-          .sort((a, b) => b.qty - a.qty)
-          .map((m, idx) => {
-            const color = donutColors[idx % donutColors.length];
-            const pct = (m.qty / totalQty) * 100;
-            const start = acc.toFixed(2);
-            acc += pct;
-            const end = acc.toFixed(2);
-            segments.push(`${color} ${start}% ${end}%`);
-            return `
-              <div class="legend-item">
-                <span class="legend-dot" style="background:${color};"></span>
-                <span>${escapeHtml(m.name)}: ${m.qty} (${Math.round(pct)}%)</span>
-              </div>
-            `;
-          }).join("");
-
-        roundWrap.innerHTML = `
-          <div class="donut-wrap">
-            <div class="donut-ring" style="background:conic-gradient(${segments.join(", ")});">
-              <div class="donut-hole">
-                <span>${totalQty}</span>
-                <span style="font-size:9px;color:#64748b;">TOTAL</span>
-              </div>
-            </div>
-            <div class="legend-list">${legendHtml}</div>
-          </div>
-        `;
-      }
-
-      const stepWrap = document.getElementById("stepChartWrap");
-      if (!filtered.length) {
-        stepWrap.innerHTML = "No steps available.";
-      } else {
-        const recentSteps = [...filtered].reverse().slice(-6);
-        stepWrap.innerHTML = `
-          <div class="step-list">
-            ${recentSteps.map((st, i) => `
-              <div class="step-item">
-                <div class="step-top">
-                  <span>Step ${i + 1}: ${escapeHtml(formatDisplayDate(st.dateStr))} — ${escapeHtml(st.worker)}</span>
-                  <span>+${st.totalQty} pcs</span>
-                </div>
-              </div>
-            `).join("")}
-          </div>
-        `;
-      }
-
-      const modelBarWrap = document.getElementById("modelBarChartWrap");
-      if (!modelList.length) {
-        modelBarWrap.innerHTML = "No model summary.";
-      } else {
-        const maxModelQty = Math.max(1, ...modelList.map((m) => m.qty));
-        modelBarWrap.innerHTML = modelList
-          .sort((a, b) => b.qty - a.qty)
-          .map((m) => {
-            const pct = Math.min(100, Math.round((m.qty / maxModelQty) * 100));
-            return `
-              <div class="growth-row">
-                <div class="growth-top">
-                  <span>${escapeHtml(m.name)} (Rej: ${m.reject})</span>
-                  <span>${m.qty} pcs</span>
-                </div>
-                <div class="bar-bg"><div class="bar-fill blue" style="width:${pct}%;"></div></div>
-              </div>
-            `;
-          }).join("");
-      }
+      const maxS = Math.max(1, ...staffList.map((s) => s.qty));
+      document.getElementById("empGrowthTargetWrap").innerHTML = staffList.sort((a,b)=>b.qty-a.qty).map(s=>`<div class="growth-row"><div class="growth-top"><span>${escapeHtml(s.name)}</span><span>${s.qty} pcs</span></div><div class="bar-bg"><div class="bar-fill" style="width:${Math.round((s.qty/maxS)*100)}%;"></div></div></div>`).join("") || "No data.";
+      let acc = 0; const segs = [];
+      const leg = modelList.sort((a,b)=>b.qty-a.qty).map((m,i)=>{const c=donutColors[i%donutColors.length];const p=totalQty?(m.qty/totalQty)*100:0;const s=acc.toFixed(2);acc+=p;segs.push(`${c} ${s}% ${acc.toFixed(2)}%`);return `<div class="legend-item"><span class="legend-dot" style="background:${c};"></span><span>${escapeHtml(m.name)}: ${m.qty}</span></div>`;}).join("");
+      document.getElementById("roundChartWrap").innerHTML = totalQty ? `<div class="donut-wrap"><div class="donut-ring" style="background:conic-gradient(${segs.join(",")});"><div class="donut-hole">${totalQty}</div></div><div class="legend-list">${leg}</div></div>` : "No data.";
+      document.getElementById("stepChartWrap").innerHTML = `<div class="step-list">${filtered.slice(0,6).map((st,i)=>`<div class="step-item"><div class="step-top"><span>#${i+1} ${escapeHtml(st.worker)}</span><span>+${st.totalQty}</span></div></div>`).join("")}</div>`;
+      const maxM = Math.max(1, ...modelList.map((m) => m.qty));
+      document.getElementById("modelBarChartWrap").innerHTML = modelList.sort((a,b)=>b.qty-a.qty).map(m=>`<div class="growth-row"><div class="growth-top"><span>${escapeHtml(m.name)}</span><span>${m.qty} pcs</span></div><div class="bar-bg"><div class="bar-fill blue" style="width:${Math.round((m.qty/maxM)*100)}%;"></div></div></div>`).join("") || "No data.";
     }
 
     const editModal = document.getElementById("editModal");
-    const editForm = document.getElementById("editForm");
     const editItemsContainer = document.getElementById("editItemsContainer");
-
     function addEditItemRow(model = "", qty = 0, reject = 0) {
       const row = document.createElement("div");
       row.className = "edit-item-row";
-      row.innerHTML = `
-        <input type="text" class="e-model" placeholder="Model" value="${escapeHtml(model)}" required />
-        <input type="number" class="e-qty" min="0" placeholder="Qty" value="${Number(qty) || 0}" required />
-        <input type="number" class="e-rej" min="0" placeholder="Reject" value="${Number(reject) || 0}" required />
-        <button type="button" class="btn-del e-rm">✕</button>
-      `;
-      row.querySelector(".e-rm").addEventListener("click", () => {
-        if (editItemsContainer.children.length > 1) row.remove();
-      });
+      row.innerHTML = `<input type="text" class="e-model" value="${escapeHtml(model)}" required /><input type="number" class="e-qty" min="0" value="${Number(qty)||0}" required /><input type="number" class="e-rej" min="0" value="${Number(reject)||0}" required /><button type="button" class="btn-del e-rm">✕</button>`;
+      row.querySelector(".e-rm").addEventListener("click", () => { if (editItemsContainer.children.length > 1) row.remove(); });
       editItemsContainer.appendChild(row);
     }
-
     function openEditModal(id) {
       const rec = allRecords.find((r) => r.id === id);
       if (!rec) return;
@@ -1896,243 +858,124 @@
       document.getElementById("editWorker").value = rec.worker || "";
       document.getElementById("editEnteredBy").value = rec.enteredBy || "";
       editItemsContainer.innerHTML = "";
-      (rec.items.length ? rec.items : [{ model: "", qty: 0, reject: 0 }]).forEach((it) => {
-        addEditItemRow(it.model, it.qty, it.reject);
-      });
+      (rec.items.length ? rec.items : [{ model: "", qty: 0, reject: 0 }]).forEach((it) => addEditItemRow(it.model, it.qty, it.reject));
       editModal.classList.remove("hidden");
     }
-
-    function closeEditModal() {
-      editingDocId = null;
-      editModal.classList.add("hidden");
-    }
-
-    document.getElementById("closeModalBtn").addEventListener("click", closeEditModal);
-    document.getElementById("cancelEditBtn").addEventListener("click", closeEditModal);
+    document.getElementById("closeModalBtn").addEventListener("click", () => editModal.classList.add("hidden"));
+    document.getElementById("cancelEditBtn").addEventListener("click", () => editModal.classList.add("hidden"));
     document.getElementById("addEditItemBtn").addEventListener("click", () => addEditItemRow());
-
-    editForm.addEventListener("submit", async (e) => {
+    document.getElementById("editForm").addEventListener("submit", async (e) => {
       e.preventDefault();
-      if (!editingDocId) return;
-
-      const updatedItems = Array.from(editItemsContainer.querySelectorAll(".edit-item-row"))
-        .map((row) => ({
-          model: row.querySelector(".e-model").value.trim(),
-          qty: Math.max(0, Number(row.querySelector(".e-qty").value) || 0),
-          reject: Math.max(0, Number(row.querySelector(".e-rej").value) || 0)
-        }))
-        .filter((it) => it.model || it.qty > 0 || it.reject > 0);
-
-      if (!updatedItems.length) {
-        alert("Please enter at least one valid model or quantity.");
-        return;
-      }
-
-      try {
-        await updateDoc(doc(db, "production", editingDocId), {
-          entryDate: document.getElementById("editDate").value,
-          worker: document.getElementById("editWorker").value.trim(),
-          enteredBy: document.getElementById("editEnteredBy").value.trim(),
-          items: updatedItems
-        });
-        closeEditModal();
-      } catch (err) {
-        alert("Update failed: " + err.message);
-      }
+      const items = Array.from(editItemsContainer.querySelectorAll(".edit-item-row")).map((row) => ({
+        model: row.querySelector(".e-model").value.trim(),
+        qty: Math.max(0, Number(row.querySelector(".e-qty").value) || 0),
+        reject: Math.max(0, Number(row.querySelector(".e-rej").value) || 0)
+      }));
+      await updateDoc(doc(db, "production", editingDocId), {
+        entryDate: document.getElementById("editDate").value,
+        worker: document.getElementById("editWorker").value.trim(),
+        enteredBy: document.getElementById("editEnteredBy").value.trim(),
+        items
+      });
+      editModal.classList.add("hidden");
     });
-
     async function deleteRecord(id) {
-      if (!confirm("Delete this production record from Firestore?")) return;
-      try {
-        await deleteDoc(doc(db, "production", id));
-      } catch (err) {
-        alert("Delete failed: " + err.message);
-      }
+      if (confirm("Delete this record?")) await deleteDoc(doc(db, "production", id));
     }
 
-    document.querySelectorAll(".nav-tab").forEach((tab) => {
-      tab.addEventListener("click", () => {
-        document.querySelectorAll(".nav-tab").forEach((t) => t.classList.remove("active"));
-        tab.classList.add("active");
-        const v = tab.dataset.view;
-        document.getElementById("viewDashboard").classList.toggle("hidden", v !== "dashboard");
-        document.getElementById("viewProduction").classList.toggle("hidden", v !== "production");
-        document.getElementById("viewChart").classList.toggle("hidden", v !== "chart");
-      });
-    });
-
-    [periodSelect, staffFilter, dateFilter, fromDateInput, toDateInput].forEach((el) => {
-      el.addEventListener("change", renderAll);
-    });
-    document.getElementById("targetOptional").addEventListener("input", renderAll);
-    document.getElementById("chartTargetInput").addEventListener("input", renderAll);
-
-    resetBtn.addEventListener("click", () => {
-      periodSelect.value = "all";
-      staffFilter.value = "";
-      dateFilter.value = "";
-      fromDateInput.value = "";
-      toDateInput.value = "";
-      renderAll();
-    });
-
-    liveUpdateBtn.addEventListener("click", () => {
-      setDiag("Live Status: Synced with Firestore (" + allRecords.length + " records)", "ok");
-      renderAll();
-    });
-
-    const directSecPrintHolder = document.getElementById("directSecPrintHolder");
-
-    function cleanupDirectSecPrint() {
-      document.body.classList.remove("direct-sec-print");
-      directSecPrintHolder.innerHTML = "";
-    }
-
-    window.addEventListener("afterprint", cleanupDirectSecPrint);
-
-    function directPrintSection(sectionId) {
-      cleanupDirectSecPrint();
-      const sourceEl = document.getElementById(sectionId);
-      if (!sourceEl) {
-        window.print();
-        return;
-      }
-
-      const bannerHtml = document.querySelector(".navy-banner")?.outerHTML || "";
-      const clonedSection = sourceEl.cloneNode(true);
-      clonedSection.querySelectorAll(".btn-sec-print, .btn-edit, .btn-del, .no-print").forEach((el) => el.remove());
-
-      directSecPrintHolder.innerHTML = `${bannerHtml}${clonedSection.outerHTML}`;
-      document.body.classList.add("direct-sec-print");
-
-      requestAnimationFrame(() => {
-        setTimeout(() => {
-          window.print();
-          setTimeout(cleanupDirectSecPrint, 800);
-        }, 60);
-      });
-    }
-
-    document.getElementById("printAllBtn").addEventListener("click", () => {
-      cleanupDirectSecPrint();
-      window.print();
-    });
-    document.getElementById("printHmlBtn").addEventListener("click", () => directPrintSection("dashHmlCard"));
-    document.getElementById("printMatrixBtn").addEventListener("click", () => directPrintSection("staffDayMatrixCard"));
-    document.getElementById("printModelLogBtn").addEventListener("click", () => directPrintSection("modelRowsCard"));
-    document.getElementById("printProdBtn").addEventListener("click", () => directPrintSection("productionOnlyCard"));
-    document.getElementById("printChartBtn").addEventListener("click", () => directPrintSection("chartOnlyCard"));
-
+    document.querySelectorAll(".nav-tab").forEach((tab) => tab.addEventListener("click", () => {
+      document.querySelectorAll(".nav-tab").forEach((t) => t.classList.remove("active"));
+      tab.classList.add("active");
+      const v = tab.dataset.view;
+      document.getElementById("viewDashboard").classList.toggle("hidden", v !== "dashboard");
+      document.getElementById("viewProduction").classList.toggle("hidden", v !== "production");
+      document.getElementById("viewChart").classList.toggle("hidden", v !== "chart");
+    }));
+    [periodSelect, staffFilter, dateFilter, fromDateInput, toDateInput].forEach((el) => el.addEventListener("change", renderAll));
+    document.getElementById("resetBtn").addEventListener("click", () => { periodSelect.value = "all"; staffFilter.value = ""; dateFilter.value = ""; fromDateInput.value = ""; toDateInput.value = ""; renderAll(); });
+    document.getElementById("liveUpdateBtn").addEventListener("click", renderAll);
+    document.getElementById("printAllBtn").addEventListener("click", () => window.print());
     document.getElementById("exportCsvBtn").addEventListener("click", () => {
-      const rows = [["Date", "Day", "Entered By", "Staff", "Model", "Qty", "Reject", "Total Qty"]];
-      getFlatModelRows(getFilteredRecords()).forEach((r) => {
-        rows.push([
-          formatDisplayDate(r.dateStr),
-          r.dayName,
-          r.enteredBy,
-          r.worker,
-          r.model,
-          r.qty,
-          r.reject,
-          r.totalQty
-        ]);
-      });
-      const csv = "\uFEFF" + rows.map((r) => r.map((c) => `"${String(c ?? "").replace(/"/g, '""')}"`).join(",")).join("\n");
-      const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = "klp-production-report.csv";
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      const rows = [["Date","Day","Staff","Model","Qty","Reject","Total"]];
+      getFlatModelRows(getFilteredRecords()).forEach((r) => rows.push([formatDisplayDate(r.dateStr), r.dayName, r.worker, r.model, r.qty, r.reject, r.totalQty]));
+      const blob = new Blob(["\uFEFF" + rows.map(r=>r.map(c=>`"${String(c??"").replace(/"/g,'""')}"`).join(",")).join("\n")], { type: "text/csv;charset=utf-8;" });
+      const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "klp-report.csv"; a.click();
     });
-
     document.getElementById("backupJsonBtn").addEventListener("click", () => {
       const blob = new Blob([JSON.stringify(getFilteredRecords(), null, 2)], { type: "application/json" });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = "klp-production-backup.json";
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "klp-backup.json"; a.click();
     });
 
-    renderStaffFilterOptions();
-    renderAll();
-
-    onSnapshot(empCol, (snap) => {
-      firestoreEmployees = [];
-      snap.forEach((d) => {
-        const name = d.data()?.name;
-        if (typeof name === "string" && name.trim()) {
-          firestoreEmployees.push(name.trim());
-        }
+    function startListeners() {
+      if (unsubEmp) unsubEmp();
+      if (unsubProd) unsubProd();
+      unsubEmp = onSnapshot(empCol, (snap) => {
+        staffProfiles = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+        renderStaffFilterOptions();
+        renderStaffAccessList();
+        renderAll();
       });
-      renderStaffFilterOptions();
-      renderAll();
-    });
-
-    onSnapshot(query(prodCol, orderBy("createdAt", "desc")), (snap) => {
-      const recordsMap = new Map();
-      const newlyAddedRecords = [];
-
-      snap.docChanges().forEach((change) => {
-        if (change.type === "added") {
-          const raw = change.doc.data();
+      unsubProd = onSnapshot(query(prodCol, orderBy("createdAt", "desc")), (snap) => {
+        const added = [];
+        snap.docChanges().forEach((ch) => { if (ch.type === "added") added.push({ id: ch.doc.id, ...ch.doc.data() }); });
+        allRecords = snap.docs.map((docSnap) => {
+          const raw = docSnap.data();
           const items = normalizeRecordItems(raw);
-          const totalQty = items.reduce((s, i) => s + i.qty, 0);
-          const totalReject = items.reduce((s, i) => s + i.reject, 0);
-          newlyAddedRecords.push({
-            id: change.doc.id,
+          return {
+            id: docSnap.id,
             dateStr: getRecordDateStr(raw),
             worker: String(raw.worker || "").trim(),
             enteredBy: String(raw.enteredBy || "").trim(),
             items,
-            totalQty,
-            totalReject
-          });
-        }
-      });
-
-      snap.forEach((docSnap) => {
-        const raw = docSnap.data();
-        const items = normalizeRecordItems(raw);
-        const totalQty = items.reduce((s, i) => s + i.qty, 0);
-        const totalReject = items.reduce((s, i) => s + i.reject, 0);
-
-        recordsMap.set(docSnap.id, {
-          id: docSnap.id,
-          dateStr: getRecordDateStr(raw),
-          worker: String(raw.worker || "").trim(),
-          enteredBy: String(raw.enteredBy || "").trim(),
-          items,
-          totalQty,
-          totalReject
+            totalQty: items.reduce((s,i)=>s+i.qty,0),
+            totalReject: items.reduce((s,i)=>s+i.reject,0)
+          };
         });
+        if (isInitialProdSnapshot) { allRecords.forEach((r)=>notifiedRecordIds.add(r.id)); isInitialProdSnapshot = false; }
+        else if (added[0] && !notifiedRecordIds.has(added[0].id)) {
+          notifiedRecordIds.add(added[0].id);
+          liveAlertText.firstChild.textContent = `🔔 New Entry: ${added[0].worker || "Staff"}`;
+          liveAlertSub.textContent = `Date: ${formatDisplayDate(getRecordDateStr(added[0]))}`;
+          liveAlertBanner.classList.remove("hidden");
+          playTone();
+        }
+        liveBannerBadge.textContent = `Firestore Cloud Live (${allRecords.length})`;
+        setDiag(`Live Status: Connected (${allRecords.length} records)`, "ok");
+        renderStaffFilterOptions();
+        renderStaffAccessList();
+        renderAll();
+      }, (err) => {
+        liveBannerBadge.textContent = "Permission / Connection Error";
+        setDiag("Live Status: " + err.message, "err");
       });
+    }
 
-      allRecords = Array.from(recordsMap.values());
-
-      if (isInitialProdSnapshot) {
-        allRecords.forEach((rec) => notifiedRecordIds.add(rec.id));
-        isInitialProdSnapshot = false;
-      } else if (newlyAddedRecords.length > 0) {
-        // Trigger alert for the most recent newly added entry
-        triggerNewEntryAlert(newlyAddedRecords[0]);
+    onAuthStateChanged(auth, async (user) => {
+      const email = (user?.email || "").toLowerCase();
+      if (user && OWNER_EMAILS.includes(email)) {
+        loginOverlay.classList.add("hidden");
+        loginErrorMsg.textContent = "";
+        startListeners();
+      } else {
+        if (unsubEmp) { unsubEmp(); unsubEmp = null; }
+        if (unsubProd) { unsubProd(); unsubProd = null; }
+        if (user) { await signOut(auth); loginErrorMsg.textContent = "Not an authorized Owner email."; }
+        loginOverlay.classList.remove("hidden");
       }
-
-      liveBannerBadge.textContent = `Firestore Cloud Live (${allRecords.length} Records)`;
-      setDiag("Live Status: Connected to Firestore (" + allRecords.length + " records live)", "ok");
-      renderStaffFilterOptions();
-      renderAll();
-    }, (err) => {
-      liveBannerBadge.textContent = "Firestore Connection Error";
-      setDiag("Live Status: Firestore Error — " + err.message, "err");
     });
+
+    loginForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      loginErrorMsg.textContent = "";
+      try {
+        await signInWithEmailAndPassword(auth, document.getElementById("loginEmail").value.trim(), document.getElementById("loginPassword").value);
+      } catch (err) { loginErrorMsg.textContent = err.message; }
+    });
+    googleLoginBtn.addEventListener("click", async () => {
+      loginErrorMsg.textContent = "";
+      try { await signInWithPopup(auth, new GoogleAuthProvider()); } catch (err) { loginErrorMsg.textContent = err.message; }
+    });
+    logoutBtn.addEventListener("click", () => signOut(auth));
   </script>
 </body>
 </html>
